@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "4eec9c3b-63db-47f4-9649-8974d07ed6fb")
+	(uuid "4d82dd23-f2e4-4c92-b830-14bdd911f12a")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Amplifier_Operational:NE5532"

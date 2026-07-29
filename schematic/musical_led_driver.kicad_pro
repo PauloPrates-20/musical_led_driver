@@ -632,7 +632,7 @@
         "uuid": "a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
       }
     ],
-    "used_designators": "R1-37,J1-3,#PWR1-57,U1-6,C1-39",
+    "used_designators": "R1-53,J1-3,#PWR1-79,U1-8,C1-56",
     "variants": []
   },
   "sheets": [
@@ -647,6 +647,10 @@
     [
       "2f74fd02-fa2f-4f0c-bd3c-e70e8d335071",
       "mid_eq"
+    ],
+    [
+      "d97766d0-6d0f-4db1-80c5-dab26a9d5678",
+      "high_eq"
     ]
   ],
   "text_variables": {},
