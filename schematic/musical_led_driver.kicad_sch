@@ -243,6 +243,269 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x04_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x04_Pin"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x04, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x04_Pin_1_1"
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Audio:NRJ6HF"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1603,6 +1866,36 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 90.17) (xy 259.08 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20a04da9-f9f2-4cc1-b721-5bd9ae1f83c5")
+	)
+	(wire
+		(pts
+			(xy 255.27 81.28) (xy 255.27 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2403ac16-a72b-4317-969c-5611f484c131")
+	)
+	(wire
+		(pts
+			(xy 200.66 44.45) (xy 205.74 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24e897ba-7c71-452c-97dd-8be9d95ef32c")
+	)
+	(wire
+		(pts
 			(xy 69.85 63.5) (xy 69.85 68.58)
 		)
 		(stroke
@@ -1653,6 +1946,56 @@
 	)
 	(wire
 		(pts
+			(xy 204.47 107.95) (xy 204.47 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d24bf06-671a-40be-b453-1f77276a4dd6")
+	)
+	(wire
+		(pts
+			(xy 246.38 143.51) (xy 255.27 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f682368-4112-4444-9413-6d63e6be06fd")
+	)
+	(wire
+		(pts
+			(xy 208.28 107.95) (xy 204.47 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "332ff68a-6f75-4870-94ba-54d227492741")
+	)
+	(wire
+		(pts
+			(xy 203.2 143.51) (xy 210.82 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fec037b-bb93-4e89-a70e-e79d03f8aa27")
+	)
+	(wire
+		(pts
+			(xy 200.66 39.37) (xy 200.66 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "435084d8-fd30-48c0-90de-5b95ee6c2ab7")
+	)
+	(wire
+		(pts
 			(xy 34.29 87.63) (xy 27.94 87.63)
 		)
 		(stroke
@@ -1660,6 +2003,16 @@
 			(type default)
 		)
 		(uuid "447906a7-7f9d-4811-8db0-6024e0ea55a0")
+	)
+	(wire
+		(pts
+			(xy 205.74 130.81) (xy 205.74 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45b52454-bb6c-43a7-9026-b47bb35b50ba")
 	)
 	(wire
 		(pts
@@ -1673,6 +2026,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 60.96) (xy 201.93 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a61a2f-cccb-415a-b137-6a89461700b1")
+	)
+	(wire
+		(pts
 			(xy 29.21 132.08) (xy 34.29 132.08)
 		)
 		(stroke
@@ -1680,6 +2043,16 @@
 			(type default)
 		)
 		(uuid "519cb21b-c3c3-4f1b-be8b-4476c96c8696")
+	)
+	(wire
+		(pts
+			(xy 241.3 52.07) (xy 247.65 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "528ed07d-4bf7-4930-afff-07355afb93da")
 	)
 	(wire
 		(pts
@@ -1743,6 +2116,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 143.51) (xy 255.27 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a20e7aa-c2d9-4ca8-8d27-a22be00d40f9")
+	)
+	(wire
+		(pts
 			(xy 68.58 35.56) (xy 68.58 39.37)
 		)
 		(stroke
@@ -1763,6 +2146,26 @@
 	)
 	(wire
 		(pts
+			(xy 203.2 86.36) (xy 203.2 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72f84fb6-6316-4663-bb4d-dab2fa1214f4")
+	)
+	(wire
+		(pts
+			(xy 203.2 91.44) (xy 208.28 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74ee67cd-4c84-400a-aeb9-5fd155953b01")
+	)
+	(wire
+		(pts
 			(xy 58.42 39.37) (xy 58.42 45.72)
 		)
 		(stroke
@@ -1780,6 +2183,16 @@
 			(type default)
 		)
 		(uuid "76671e6e-c2a4-43bd-bcfa-c478dc9aa83a")
+	)
+	(wire
+		(pts
+			(xy 207.01 152.4) (xy 207.01 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a5b5421-2cd7-4159-82f6-2594fc00ad39")
 	)
 	(wire
 		(pts
@@ -1820,6 +2233,26 @@
 			(type default)
 		)
 		(uuid "86eff797-0f95-400a-8dc3-d54ffd0a3354")
+	)
+	(wire
+		(pts
+			(xy 243.84 99.06) (xy 252.73 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b25ed6f-163f-4a0a-bafc-9c1e2a71345e")
+	)
+	(wire
+		(pts
+			(xy 252.73 99.06) (xy 252.73 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91426d0b-50dc-406d-b746-c6696bea69b8")
 	)
 	(wire
 		(pts
@@ -1913,6 +2346,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 95.25) (xy 259.08 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aac63c8b-8172-4f23-aa28-25c6fc381757")
+	)
+	(wire
+		(pts
 			(xy 31.75 24.13) (xy 36.83 24.13)
 		)
 		(stroke
@@ -1983,6 +2426,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 99.06) (xy 208.28 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b768d47f-eab3-466c-812b-9bbe9f0c9445")
+	)
+	(wire
+		(pts
 			(xy 74.93 68.58) (xy 72.39 68.58)
 		)
 		(stroke
@@ -2000,6 +2453,16 @@
 			(type default)
 		)
 		(uuid "c3f52131-6997-4a7e-8808-158725151107")
+	)
+	(wire
+		(pts
+			(xy 255.27 97.79) (xy 259.08 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c625d68d-67c5-4b8f-81f1-22ebc3b3f636")
 	)
 	(wire
 		(pts
@@ -2033,6 +2496,26 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 60.96) (xy 201.93 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca1f717c-e132-4669-9079-a3e50126c0fa")
+	)
+	(wire
+		(pts
+			(xy 247.65 52.07) (xy 247.65 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dce802b5-1f2b-4a66-aa89-cef39856d264")
+	)
+	(wire
+		(pts
 			(xy 73.66 35.56) (xy 73.66 40.64)
 		)
 		(stroke
@@ -2040,6 +2523,16 @@
 			(type default)
 		)
 		(uuid "dfec81e7-941a-4193-8d41-34a6a5e246f0")
+	)
+	(wire
+		(pts
+			(xy 210.82 152.4) (xy 207.01 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e365204a-b932-4059-bf75-2c3a3656f0a1")
 	)
 	(wire
 		(pts
@@ -2073,6 +2566,26 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 92.71) (xy 259.08 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f938a0fa-2129-42ec-95a2-1a9aeaa87da3")
+	)
+	(wire
+		(pts
+			(xy 205.74 135.89) (xy 210.82 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9ab08ed-9591-4857-8b20-bff4623bde8a")
+	)
+	(wire
+		(pts
 			(xy 62.23 125.73) (xy 71.12 125.73)
 		)
 		(stroke
@@ -2091,6 +2604,16 @@
 		)
 		(uuid "ff3b4891-d0d1-4ceb-ad77-ed2b5218e994")
 	)
+	(wire
+		(pts
+			(xy 201.93 52.07) (xy 205.74 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff5c87fe-5452-4b9c-a718-1d92d4d2e16d")
+	)
 	(global_label "DETECT"
 		(shape output)
 		(at 58.42 45.72 270)
@@ -2104,6 +2627,30 @@
 		(uuid "3176a33c-591b-455e-8350-1e7cec9f7c4e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 58.42 55.4784 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "R_GATE"
+		(shape input)
+		(at 201.93 52.07 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4990d89f-3772-4a34-a655-a4093a939457")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 192.232 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2184,6 +2731,54 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "B_GATE"
+		(shape input)
+		(at 203.2 143.51 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9c53a382-8140-4351-9888-3344cf2cbaff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 193.502 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "G_GATE"
+		(shape input)
+		(at 201.93 99.06 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a2c09ab2-55b6-4bf2-aa18-d91badc09fed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 192.232 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -2458,6 +3053,84 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 205.74 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0f6398d2-9b02-4f58-91c1-7c7fa39e460a")
+		(property "Reference" "#PWR083"
+			(at 205.74 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 205.74 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 205.74 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32ed6d16-29e3-4536-a586-5002ab6a8a83")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -2785,6 +3458,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 200.66 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43c8d2c5-cb8c-49e6-ad61-f8a7d58b9912")
+		(property "Reference" "#PWR011"
+			(at 200.66 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 200.66 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 200.66 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9dd2856b-c1d5-44c0-a097-490033f578d7")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 27.94 64.77 0)
 		(unit 1)
@@ -2863,6 +3614,94 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 264.16 95.25 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "510b565e-d4c4-42c0-9dda-a1941b948021")
+		(property "Reference" "J4"
+			(at 265.43 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x04_Pin"
+			(at 265.43 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x04_P2.00mm_Vertical"
+			(at 264.16 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 264.16 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "aa2ff63b-6384-4dc7-be03-a9e54fc46ae5")
+		)
+		(pin "1"
+			(uuid "99d3e9d2-9e50-408d-adc6-5fc951f8fec4")
+		)
+		(pin "2"
+			(uuid "36caf368-bf58-44d4-b1f3-40f8898895ee")
+		)
+		(pin "4"
+			(uuid "c3e81a3e-739c-4e6a-bf62-ba5f6f12ab4c")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 36.83 19.05 0)
 		(unit 1)
@@ -2935,6 +3774,84 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 255.27 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "551b0d59-78a9-47d7-9b64-21b631b3c7a6")
+		(property "Reference" "#PWR087"
+			(at 255.27 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 255.27 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 255.27 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 255.27 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "19fd86a2-09fc-47e7-9601-68f1b112334f")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -3030,6 +3947,84 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 207.01 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5dfa6129-e72d-480a-9a78-73135f0bc901")
+		(property "Reference" "#PWR084"
+			(at 207.01 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 207.01 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 207.01 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b786c0a8-4cb9-44a3-96b7-4747ff86290c")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -3192,6 +4187,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:VCC")
+		(at 203.2 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6c5dc541-781e-40d4-8d95-5158ff93db14")
+		(property "Reference" "#PWR013"
+			(at 203.2 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 203.2 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "243a5caf-5b91-4ff8-a0d1-13bbbb5c78f3")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Audio:NRJ6HF")
 		(at 72.39 58.42 90)
 		(mirror x)
@@ -3288,6 +4361,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 201.93 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "735b4160-3e18-418c-b72b-38fd96056aba")
+		(property "Reference" "#PWR012"
+			(at 201.93 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 201.93 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 201.93 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83c86de8-e789-497f-b574-2909a6faba33")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 74.93 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -3359,6 +4510,84 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 204.47 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7d7f949-8216-47ee-8e25-142cf60b099b")
+		(property "Reference" "#PWR080"
+			(at 204.47 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 204.47 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 204.47 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad6e8201-000f-463f-9904-fa57c903982b")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -4094,6 +5323,178 @@
 		)
 	)
 	(sheet
+		(at 208.28 85.09)
+		(size 35.56 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4cc0157e-c691-4c7d-a915-f8d0ab2f3e20")
+		(property "Sheetname" "led_drive1"
+			(at 208.28 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_drive.kicad_sch"
+			(at 208.28 113.6146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OUT" output
+			(at 243.84 99.06 0)
+			(uuid "d695e5f9-c9a7-4d59-8a6e-25c1c46a420b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM" input
+			(at 208.28 99.06 180)
+			(uuid "0da7b7d8-ba61-4bf0-b631-c53ab9e1e3db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" input
+			(at 208.28 91.44 180)
+			(uuid "c30b5d09-59a1-497e-b4f3-9438b072fa7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 208.28 107.95 180)
+			(uuid "194a15b7-2deb-480d-a357-0ccf18fd3261")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 205.74 38.1)
+		(size 35.56 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "782912b1-b103-4d27-ad15-69b87fe58890")
+		(property "Sheetname" "led_drive"
+			(at 205.74 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_drive.kicad_sch"
+			(at 205.74 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OUT" output
+			(at 241.3 52.07 0)
+			(uuid "26b28d72-4f11-4c8d-af35-c4f0459f8961")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM" input
+			(at 205.74 52.07 180)
+			(uuid "57593401-0741-47f9-bd8f-b7be401fedc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" input
+			(at 205.74 44.45 180)
+			(uuid "163add3f-5d14-437f-b094-dea23e437b1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 205.74 60.96 180)
+			(uuid "0c811000-93d9-4418-81ef-91333d91f004")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 34.29 158.75)
 		(size 29.21 26.67)
 		(exclude_from_sim no)
@@ -4175,6 +5576,92 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 210.82 129.54)
+		(size 35.56 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ecb561bc-e577-4f76-8a4a-451e02f3322f")
+		(property "Sheetname" "led_drive2"
+			(at 210.82 128.8284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "led_drive.kicad_sch"
+			(at 210.82 158.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OUT" output
+			(at 246.38 143.51 0)
+			(uuid "8fc640ca-9ca8-49fb-a8a8-215504e8fe4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM" input
+			(at 210.82 143.51 180)
+			(uuid "0a0b1ec5-b831-4597-adfe-7fc970ea0c7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VCC" input
+			(at 210.82 135.89 180)
+			(uuid "746700b4-e0f4-4fc0-bd68-bcd33395e8d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" input
+			(at 210.82 152.4 180)
+			(uuid "91ecf5d9-7ac3-4806-aeb4-d5a46e5ea89d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(page "7")
 				)
 			)
 		)

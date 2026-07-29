@@ -633,7 +633,7 @@
         "uuid": "a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
       }
     ],
-    "used_designators": "",
+    "used_designators": "Q1-3,J4-5,R2-4,#PWR8,#PWR10-13,#PWR80-88",
     "variants": []
   },
   "sheets": [
@@ -652,6 +652,18 @@
     [
       "d97766d0-6d0f-4db1-80c5-dab26a9d5678",
       "high_eq"
+    ],
+    [
+      "782912b1-b103-4d27-ad15-69b87fe58890",
+      "led_drive"
+    ],
+    [
+      "4cc0157e-c691-4c7d-a915-f8d0ab2f3e20",
+      "led_drive1"
+    ],
+    [
+      "ecb561bc-e577-4f76-8a4a-451e02f3322f",
+      "led_drive2"
     ]
   ],
   "text_variables": {},
