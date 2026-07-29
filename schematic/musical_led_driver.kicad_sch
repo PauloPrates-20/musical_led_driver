@@ -1444,6 +1444,12 @@
 		(uuid "0192ec94-d208-4008-8382-6aefba4d3643")
 	)
 	(junction
+		(at 72.39 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "12c1223d-ce0c-4f51-b88c-428865508c8b")
+	)
+	(junction
 		(at 38.1 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1454,6 +1460,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5f8d943f-4a29-4364-9b55-92411578a5e8")
+	)
+	(junction
+		(at 69.85 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96b8fd0a-01c5-464f-b8b1-5e873df1d8bf")
+	)
+	(junction
+		(at 74.93 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a468bd43-ff10-4c09-a899-4ade09e9c325")
 	)
 	(junction
 		(at 27.94 60.96)
@@ -1545,6 +1563,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 63.5) (xy 77.47 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16d8ab48-4302-4db6-adf4-87227527c16a")
+	)
+	(wire
+		(pts
 			(xy 29.21 101.6) (xy 29.21 105.41)
 		)
 		(stroke
@@ -1552,6 +1580,16 @@
 			(type default)
 		)
 		(uuid "17b633fb-d035-4e25-844d-8f3b4f8188ea")
+	)
+	(wire
+		(pts
+			(xy 72.39 68.58) (xy 72.39 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d4fc3b0-1bc5-4651-90fd-7d7991bbfa73")
 	)
 	(wire
 		(pts
@@ -1582,6 +1620,26 @@
 			(type default)
 		)
 		(uuid "2033ed20-36e6-44a6-8140-cf43e8c48ae4")
+	)
+	(wire
+		(pts
+			(xy 69.85 63.5) (xy 69.85 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2607209d-ada5-4cdc-8b3c-a37f30f921e4")
+	)
+	(wire
+		(pts
+			(xy 67.31 68.58) (xy 69.85 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28223018-f2a9-453d-bed9-d30a1f6906b2")
 	)
 	(wire
 		(pts
@@ -1715,6 +1773,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 68.58) (xy 74.93 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "676c3304-5bf9-4cc3-be8a-22c4bc6f71af")
+	)
+	(wire
+		(pts
 			(xy 58.42 24.13) (xy 58.42 26.67)
 		)
 		(stroke
@@ -1732,6 +1800,26 @@
 			(type default)
 		)
 		(uuid "6d9c6be3-0be5-4d98-a4af-6ce7a8da523e")
+	)
+	(wire
+		(pts
+			(xy 80.01 68.58) (xy 74.93 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76671e6e-c2a4-43bd-bcfa-c478dc9aa83a")
+	)
+	(wire
+		(pts
+			(xy 80.01 63.5) (xy 80.01 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81826077-b5d9-4f4e-8ae7-e5f9513ede3a")
 	)
 	(wire
 		(pts
@@ -1805,6 +1893,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 68.58) (xy 72.39 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a00b22ba-5062-4e9d-97ca-7dada8e56651")
+	)
+	(wire
+		(pts
 			(xy 30.48 138.43) (xy 30.48 142.24)
 		)
 		(stroke
@@ -1812,6 +1910,16 @@
 			(type default)
 		)
 		(uuid "a058cc09-2fd9-4d06-b461-c9a1841f1daa")
+	)
+	(wire
+		(pts
+			(xy 74.93 63.5) (xy 74.93 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a65c3350-c8d8-4349-b75c-30009e56106f")
 	)
 	(wire
 		(pts
@@ -1872,6 +1980,26 @@
 			(type default)
 		)
 		(uuid "b6745a59-5dfb-4eca-bd31-c216724ad45a")
+	)
+	(wire
+		(pts
+			(xy 67.31 63.5) (xy 67.31 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b75cd505-1a10-499d-aa02-0f336d5ad9b9")
+	)
+	(wire
+		(pts
+			(xy 74.93 68.58) (xy 72.39 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd529c18-bcd3-412d-9ffa-98c9a9a93e2d")
 	)
 	(wire
 		(pts
@@ -1952,6 +2080,16 @@
 			(type default)
 		)
 		(uuid "fb13f527-1197-436f-ba78-2f07ddd390e0")
+	)
+	(wire
+		(pts
+			(xy 77.47 67.31) (xy 82.55 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff3b4891-d0d1-4ceb-ad77-ed2b5218e994")
 	)
 	(global_label "DETECT"
 		(shape output)
@@ -2062,6 +2200,30 @@
 		(uuid "c977c11c-2a6e-4850-bcb0-9d308063557a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 82.0276 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "AUDIO_IN"
+		(shape input)
+		(at 82.55 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0174c93-2391-4bcf-90a0-bbab98757ec6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 94.0625 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3024,6 +3186,179 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
 					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Audio:NRJ6HF")
+		(at 72.39 58.42 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6cebfef3-7b5e-4b05-a59e-d6a6ebc7c54c")
+		(property "Reference" "J3"
+			(at 82.55 55.2449 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "NRJ6HF"
+			(at 82.55 57.7849 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HF_Horizontal"
+			(at 72.39 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.neutrik.com/en/product/nrj6hf"
+			(at 72.39 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Slim Jacks, 6.35mm (1/4in) stereo jack, switched, fully threaded nose"
+			(at 72.39 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "TN"
+			(uuid "c7b25382-f21f-47af-aff5-725c503b12f2")
+		)
+		(pin "RN"
+			(uuid "580d77bb-1130-4b04-8319-85536826a665")
+		)
+		(pin "R"
+			(uuid "7d7a0f75-4d37-4fb6-906f-7318dd8f82cc")
+		)
+		(pin "T"
+			(uuid "b028d4d0-46db-4e16-9349-9b5b19104d93")
+		)
+		(pin "S"
+			(uuid "a38de377-7f91-4224-ae09-331a23e8cc37")
+		)
+		(pin "SN"
+			(uuid "6c349673-9fa7-4e7d-ba5f-cdc2a32ab61f")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e6c875b-59ab-4ec0-889b-7f6749d2646b")
+		(property "Reference" "#PWR09"
+			(at 74.93 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 74.93 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2428050b-bd85-4772-bb87-c5ad7578a4f4")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
