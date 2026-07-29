@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "48087b3f-a137-49d3-b913-4109cdac1d19")
+	(uuid "4eec9c3b-63db-47f4-9649-8974d07ed6fb")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Amplifier_Operational:NE5532"
@@ -2376,7 +2376,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0071e3da-a9b9-4405-aa9f-005e44c0c322")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR035"
 			(at 97.79 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2431,12 +2431,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "16cbd5e9-9861-413a-9353-e4ca4c47bbcc")
+			(uuid "2a26750b-27e8-4602-9aa2-4dfb3263269e")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR010")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -2454,7 +2454,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09acd004-89bd-423d-b46d-adcafc309b27")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 213.36 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2511,7 +2511,7 @@
 			(uuid "1033c4d5-d98d-4bb5-b251-62e99240f94c")
 		)
 		(pin "5"
-			(uuid "39049c87-533a-4800-8184-bac5e9e4576e")
+			(uuid "6330169c-4901-41d4-adaf-d32d0196c111")
 		)
 		(pin "1"
 			(uuid "2571468a-7ffb-425d-bdc4-6f973dec0a65")
@@ -2520,10 +2520,10 @@
 			(uuid "7d7a1af1-552c-4713-8579-2975926d5468")
 		)
 		(pin "6"
-			(uuid "de30115c-7fc5-4faa-97f6-bb6292b6793f")
+			(uuid "688701fb-e37b-4cef-86a3-0eeb8664053c")
 		)
 		(pin "7"
-			(uuid "a522df22-4a94-4d4b-95e8-4419e5344ce4")
+			(uuid "e8be6d1b-cb7e-4750-a601-4680106d17fa")
 		)
 		(pin "8"
 			(uuid "a65dd2a6-1211-4bf4-8e26-eaa615301f85")
@@ -2534,7 +2534,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "U2")
+					(reference "U4")
 					(unit 2)
 				)
 			)
@@ -2606,10 +2606,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5b7dcdac-0210-4bc5-a796-0148d8065ddc")
+			(uuid "978ba724-2f18-47c8-9f3c-d7553f6304d7")
 		)
 		(pin "2"
-			(uuid "6b4eb9d6-d463-4095-b70a-04769d734b54")
+			(uuid "01c8c89c-704a-43f8-b31e-b91df610b6c9")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -2632,7 +2632,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d228b13-ca8c-4ca9-8696-ace9f6951f6b")
-		(property "Reference" "C3"
+		(property "Reference" "C21"
 			(at 101.6 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2688,15 +2688,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "9d3ed992-4e39-4207-83ef-1ebf54e893c5")
+			(uuid "dd8c8355-8d0c-45f3-80e4-ce2353cb1b96")
 		)
 		(pin "1"
-			(uuid "6bee9178-1ad5-4624-9608-c538336df452")
+			(uuid "a4838120-0f41-4632-b8f3-24bc80ed600c")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C3")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -2769,7 +2769,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8c9ee3f1-ffae-4e5f-88fe-cf043ec7414b")
+			(uuid "65517a40-a5f0-4097-8681-ae87785b838b")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -2847,7 +2847,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ee1c45b3-b9ae-45ac-8cbb-06a2b257f607")
+			(uuid "f2922a66-f97b-4948-97e3-26a5733ab8ed")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -2881,7 +2881,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "1000u"
 			(at 201.93 136.2709 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2926,10 +2926,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "950cb532-011a-4081-9855-ff4e816e4f2e")
+			(uuid "8d124f94-dda5-4b0a-b4c7-384ff2352565")
 		)
 		(pin "1"
-			(uuid "469d1c03-43de-4c58-ac5d-7c37b0255afa")
+			(uuid "1dc5413d-b9a2-4314-92a1-a0d44fd30ea2")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3007,7 +3007,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ff744802-4f37-420b-9e1a-e37c98288b39")
+			(uuid "1115f0e6-e785-4c27-9298-5b668af03b49")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3030,7 +3030,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28edd12f-8d5e-44b4-ad74-bc8d7be16e93")
-		(property "Reference" "C4"
+		(property "Reference" "C23"
 			(at 109.22 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3084,15 +3084,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "1f19a47a-70fe-43d5-96ae-6f851ed3e05b")
+			(uuid "7a31c3bd-dfa7-493c-b2d9-ea9771ff24de")
 		)
 		(pin "2"
-			(uuid "172dbfb8-a08f-48db-ab81-535cf0bec036")
+			(uuid "3625fff9-1fc4-4e28-a03f-2024f9e0aaf8")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C4")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -3166,10 +3166,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1a839244-d833-4693-9e5a-9ff660182734")
+			(uuid "d75cd708-8fe7-410f-9e79-1d9e7cc51f59")
 		)
 		(pin "1"
-			(uuid "76456a25-6024-4df3-92f3-45479b7dfde1")
+			(uuid "6866f9a1-e6a2-4338-8c93-d80cfa248d9b")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3246,10 +3246,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "1bd18cc9-baf6-4cb6-a689-25c2dc53ea34")
+			(uuid "3d7caf47-d3bf-42aa-94f3-e2e0c169297d")
 		)
 		(pin "1"
-			(uuid "5f4715ad-8f06-46bb-bd7d-b20843e5d6b9")
+			(uuid "1840c843-8ff1-47e0-b6b0-c5599ea1bdca")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3272,7 +3272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37143b58-6bd8-4ce9-9fc4-9cb76e9d618f")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 38.1 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3328,7 +3328,7 @@
 			)
 		)
 		(pin "4"
-			(uuid "1033c4d5-d98d-4bb5-b251-62e99240f94c")
+			(uuid "255e3efe-c43e-42d8-9f2a-933c29935534")
 		)
 		(pin "5"
 			(uuid "39049c87-533a-4800-8184-bac5e9e4576e")
@@ -3346,7 +3346,7 @@
 			(uuid "a522df22-4a94-4d4b-95e8-4419e5344ce4")
 		)
 		(pin "8"
-			(uuid "a65dd2a6-1211-4bf4-8e26-eaa615301f85")
+			(uuid "70d1f87d-77b8-43c7-8c42-d5d6f79ed1e0")
 		)
 		(pin "3"
 			(uuid "b3e9db19-f5bc-4ee1-b2f1-9643076b2dd0")
@@ -3354,7 +3354,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "U2")
+					(reference "U4")
 					(unit 3)
 				)
 			)
@@ -3428,10 +3428,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "fcc2a20b-02f1-4003-ab73-6599a396a081")
+			(uuid "73b1886e-6476-414c-9de4-f32535ddf6ee")
 		)
 		(pin "1"
-			(uuid "5bf00f9c-8c72-4c95-9f6d-79f018e4ebbf")
+			(uuid "2dbb020c-7a0c-49b4-bc1f-1437e328f2a0")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3509,7 +3509,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fa17fd16-9a03-4d79-89e7-ad986ffd0521")
+			(uuid "86a2ea1f-671d-417b-972a-5a92e7d40883")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3588,10 +3588,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "e1c7676a-371b-4ac2-98fe-5d10a3eea1cf")
+			(uuid "11e8858f-878f-4bed-82a6-c4951c1e6e28")
 		)
 		(pin "1"
-			(uuid "4d92435e-d6d8-4914-8f7b-ede54750a7e2")
+			(uuid "2c486182-4dd0-4e1b-8e63-ff62e06d6cb1")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3668,10 +3668,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c9f2c83f-fc0b-4f3a-abae-bf9bb9d22ebc")
+			(uuid "0c20dd80-11a2-4832-b04c-40f17aa1255c")
 		)
 		(pin "2"
-			(uuid "87f62256-c3fa-49e3-b749-b95d2d6c0c95")
+			(uuid "0ecf2e3b-bcb8-48f3-8449-fb085a89644c")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3750,10 +3750,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "34fa7a59-067b-46f9-b67c-8ec486989129")
+			(uuid "65e3ea60-f6b5-4767-b086-5faeb9075997")
 		)
 		(pin "1"
-			(uuid "13b0e1b1-f8b7-4b51-9e54-4230ef00001d")
+			(uuid "8868adc6-517e-4745-9b47-8951667eba5b")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3776,7 +3776,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bb3bba7-fa84-49f4-9057-7ef75eca5a68")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR030"
 			(at 36.83 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3831,12 +3831,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "418baca1-22e8-4611-914a-f831a16abac2")
+			(uuid "43e17220-f2ca-4c36-97bc-18be5f81a1f0")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR08")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -3909,7 +3909,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6c0e0b7c-38be-43af-bfe9-a5a3ec8b72d1")
+			(uuid "6db7a74b-a847-4fbd-9fd3-bbc764ef5f81")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -3932,7 +3932,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b3e0b33-9bee-459e-9246-f83b74e968af")
-		(property "Reference" "C2"
+		(property "Reference" "C11"
 			(at 78.74 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3986,15 +3986,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "d14b86da-8c2b-4b8a-b06f-7a4e7e7fbac4")
+			(uuid "fd3bade0-384c-4fe1-9640-e955317ec495")
 		)
 		(pin "1"
-			(uuid "29cc65ef-a6c4-48b5-b103-43ee1928bf30")
+			(uuid "87d9ec9f-34ae-415e-8a9c-d52e06abb3c3")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C2")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -4068,10 +4068,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "7e509de0-63b0-4ea9-93ba-f95056057bd5")
+			(uuid "fc62f85a-cecf-41f2-8ae9-16499e8dea77")
 		)
 		(pin "1"
-			(uuid "826f8d93-c06e-4ff0-84a6-9b91e143a7af")
+			(uuid "58be08a9-9f01-42b5-be41-55c0ac32d71e")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -4094,7 +4094,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61b7e394-bc57-4aaa-a008-17caa6048170")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR039"
 			(at 116.84 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4149,12 +4149,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c237775-c78b-4ac0-8bee-4a147eae1575")
+			(uuid "737e3c37-42ae-4765-aab0-7254ece9c3c4")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR011")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -4172,7 +4172,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6255bff0-acb3-4cb4-82da-3cdbcda224b2")
-		(property "Reference" "R4"
+		(property "Reference" "R24"
 			(at 127 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4228,15 +4228,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "c45c4f7f-117a-41f3-967c-f3bf3a7ec3e4")
+			(uuid "f6762fa1-cca4-4e97-a1ef-97c446b5cf45")
 		)
 		(pin "1"
-			(uuid "930ae8fe-18b9-40dd-b5b5-9ebd17bdca9d")
+			(uuid "25f6eb24-dba3-460c-a399-995f12a56d53")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R4")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -4254,7 +4254,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "630c8e7c-74dd-4b2b-a71f-3441bc5c8707")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR041"
 			(at 124.46 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4309,12 +4309,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9a544d81-2701-4ff7-871e-7951b8d8daca")
+			(uuid "c82023fa-88bb-47f5-a822-b5a4a8fe78f2")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR012")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -4387,7 +4387,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f5449f62-5e05-4f84-8b74-afc65e64bf55")
+			(uuid "61406f3c-1f79-4f39-939a-ffb1d5c635df")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -4464,10 +4464,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "12a1923a-624d-4769-a667-f0b6faee5d8f")
+			(uuid "4468b5a1-01ea-451b-8110-754e3ce9a21d")
 		)
 		(pin "1"
-			(uuid "3c9897dd-17e0-49ad-ae65-843f430a6034")
+			(uuid "86170ebd-6ac2-45ef-82c0-1c138202b9a2")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -4490,7 +4490,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6abb0e8b-a99f-4d3f-93b8-c1a92763d320")
-		(property "Reference" "R2"
+		(property "Reference" "R19"
 			(at 90.17 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4544,15 +4544,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "afe8aef3-6871-4849-bc36-87f89876b227")
+			(uuid "a5807473-3fb0-435e-9e5c-1d75459e78d9")
 		)
 		(pin "1"
-			(uuid "c8fcdc6d-dd7b-41c1-979c-06d310fbc95c")
+			(uuid "e641d73b-2726-4d78-9e5b-1da2349f1b5f")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R2")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -4570,7 +4570,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70f170af-8c25-4fb6-bb95-2ec02db6fa00")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR040"
 			(at 124.46 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4625,12 +4625,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f13c846-12c6-4a0c-9580-5b51a1833c2e")
+			(uuid "c68b5b0a-373d-46cd-bf73-9436d0f629e7")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR013")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -4648,7 +4648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "739b4bac-d78b-40c8-812c-f9c41e384deb")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR031"
 			(at 36.83 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4703,12 +4703,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "37bc50d9-5523-48a5-b654-6fdb92443cff")
+			(uuid "07e9edb0-30b7-4a33-b67a-8ea71698f14f")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR09")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -4781,7 +4781,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9b879b19-d603-4f5e-8bab-04759ed065ea")
+			(uuid "7222f163-8212-4777-b485-8d58438fbf08")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -4804,7 +4804,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c08370e-52e8-478b-a50d-52c8ef06c87d")
-		(property "Reference" "C5"
+		(property "Reference" "C27"
 			(at 152.4 43.18 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4858,15 +4858,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "22cc5cc8-4332-46cb-9ab1-39936a7490eb")
+			(uuid "ffbba06b-59d1-4a8b-bb0c-c12ed73a8924")
 		)
 		(pin "1"
-			(uuid "c0fefd5f-3b00-46ae-b628-7c11ae542963")
+			(uuid "ac58ead4-11ff-43b5-89f6-2c1e834ed491")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C5")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -4938,10 +4938,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f6f6e065-dcc9-4a88-bc2e-f2c47f915fad")
+			(uuid "c931ffba-71dc-4cb6-a9f4-5d66404c9875")
 		)
 		(pin "1"
-			(uuid "1841fd62-b061-4bb8-bb00-00d9b26159bf")
+			(uuid "68ca194d-aeb8-455d-9172-04d0aac2a847")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5018,10 +5018,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "391e0ff5-b61b-4104-bb10-d71a0d793bd1")
+			(uuid "ddbf197a-2d60-4d5f-8186-23ba42985da6")
 		)
 		(pin "1"
-			(uuid "74c50003-9a5b-4743-ab31-6de16f0b3cfb")
+			(uuid "0670eef0-986b-4aba-b085-4b007f690547")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5100,10 +5100,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "d0aa5bf4-5554-431a-adc8-ce63438e3166")
+			(uuid "e89e3af2-5bbe-4aae-949f-5793fd06656a")
 		)
 		(pin "1"
-			(uuid "b4f2f105-0349-40ab-bfc9-def43d0d82e1")
+			(uuid "03e2adfd-5c26-4dd5-8b23-532c71632d01")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5182,10 +5182,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4537d063-9afa-4534-a01f-e0a6618ebfbd")
+			(uuid "5e7e2aca-7713-4eaa-9dc5-66ede894d5a8")
 		)
 		(pin "2"
-			(uuid "a9592236-461e-44b5-8d5f-171a712978cf")
+			(uuid "15f30f96-7617-4318-8b46-ee3a13f9b5a0")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5263,7 +5263,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b9f7091c-b2db-4a01-8af6-c3630152ce16")
+			(uuid "dc1ffc41-2051-4628-84b8-7735ec6969be")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5341,7 +5341,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "76bd5eff-68cb-4913-a6a8-f4c95ed73e42")
+			(uuid "bc5ab04e-e16e-42de-855e-31bc9e4f6f55")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5419,7 +5419,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2ca5b66e-10f8-4cd4-ad7c-dadd1921d563")
+			(uuid "f4d7c4b0-2316-4a58-83a4-7d27f8fba88a")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5496,10 +5496,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "0dd87b19-12bf-4427-a015-0ffed5bde624")
+			(uuid "ce872c80-ccb2-4937-acf6-f248a4f2f835")
 		)
 		(pin "2"
-			(uuid "242075ff-bf3b-4f44-8952-83a78b8936e1")
+			(uuid "75cfcbc8-9364-44c9-aa31-4bcc97b43c3e")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5578,10 +5578,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8997ab4e-6c87-4b06-be58-8abbe24dc3c1")
+			(uuid "b9bcadf6-8546-4d9c-8a5b-31c00f79526e")
 		)
 		(pin "2"
-			(uuid "0cb4f2cb-21bf-4115-8e7d-68fe7bca4847")
+			(uuid "54713af8-c0b6-48d2-87ff-e9cc90df137c")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5659,7 +5659,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "bcc9b02a-ceb4-4709-93d3-df1b13e670ca")
+			(uuid "5e9b4f54-eb1f-4b43-ad75-0dc5f9127fcd")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5682,7 +5682,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca9d5f0e-795c-4802-ab88-44ff2466d581")
-		(property "Reference" "C8"
+		(property "Reference" "C25"
 			(at 138.43 62.6109 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5738,15 +5738,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "7441ed06-0082-4834-afb9-3f55c60ab524")
+			(uuid "c42111bf-6ea0-4e01-8d7a-acaf81a26079")
 		)
 		(pin "1"
-			(uuid "f4c2b9f8-af30-441b-aaf2-726ccdfa9d2c")
+			(uuid "533483dc-161a-439a-8d87-c749deabed2d")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C8")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -5819,7 +5819,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "58b2263c-7891-45e2-a54e-46cb0ab464e7")
+			(uuid "c21b01aa-3496-40e6-aa93-a1bf96b8ea2b")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -5842,7 +5842,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d941e74e-c7e9-48bc-bba9-137aee68d4dc")
-		(property "Reference" "U2"
+		(property "Reference" "U4"
 			(at 137.16 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5902,10 +5902,10 @@
 			(uuid "39049c87-533a-4800-8184-bac5e9e4576e")
 		)
 		(pin "1"
-			(uuid "2571468a-7ffb-425d-bdc4-6f973dec0a65")
+			(uuid "7511c1ac-955b-40e3-8f6a-50fdd783b8bf")
 		)
 		(pin "2"
-			(uuid "7d7a1af1-552c-4713-8579-2975926d5468")
+			(uuid "92d0b847-82f2-4ac2-ae2f-5edcbf3f9038")
 		)
 		(pin "6"
 			(uuid "de30115c-7fc5-4faa-97f6-bb6292b6793f")
@@ -5917,12 +5917,12 @@
 			(uuid "a65dd2a6-1211-4bf4-8e26-eaa615301f85")
 		)
 		(pin "3"
-			(uuid "b3e9db19-f5bc-4ee1-b2f1-9643076b2dd0")
+			(uuid "85dd2c6b-093a-4053-8e0b-ebec791d2819")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "U2")
+					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -5995,7 +5995,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8f3fffb3-bb9a-4280-9d0d-7985ed4fef2b")
+			(uuid "bb7754c3-448f-42e2-ba48-fae9d599d969")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -6074,10 +6074,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e7073fe4-2aa7-4444-b4cc-f99edd22562d")
+			(uuid "b6fc87bd-04b3-4570-9266-4daf0409ac24")
 		)
 		(pin "2"
-			(uuid "d269104e-c9db-439d-935d-92e4c21bc6a4")
+			(uuid "fa389182-9337-458d-a577-03e1e64b17ea")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -6100,7 +6100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc0dfa27-d2b0-4a59-9642-9aca4b07bfaa")
-		(property "Reference" "C9"
+		(property "Reference" "C33"
 			(at 212.09 65.1509 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6111,7 +6111,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "1000u"
 			(at 212.09 67.6909 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,15 +6156,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "a30b5f78-cd33-4f45-844e-536f79238b64")
+			(uuid "bb29d293-15c7-4fba-9d93-42384c1db5ab")
 		)
 		(pin "1"
-			(uuid "9c5f5917-8541-4476-82d9-a9ed3f5d6b2a")
+			(uuid "d03516d0-8549-43f7-9558-833151d138c0")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C9")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -6238,10 +6238,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8b284ec3-cac8-4910-916d-ff1546d056ef")
+			(uuid "fef78f67-df9f-461f-9146-58573b2df399")
 		)
 		(pin "1"
-			(uuid "d7c39103-411b-4923-9d37-e1f91696aeea")
+			(uuid "8476f6e8-396a-45ae-be70-6a2b3b6fc5d5")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -6321,7 +6321,7 @@
 			(uuid "1033c4d5-d98d-4bb5-b251-62e99240f94e")
 		)
 		(pin "5"
-			(uuid "f72e8607-8d15-4e85-a9fc-c93d24845c38")
+			(uuid "ce726803-ad02-4921-ab01-b849a37dabfa")
 		)
 		(pin "1"
 			(uuid "2571468a-7ffb-425d-bdc4-6f973dec0a67")
@@ -6330,10 +6330,10 @@
 			(uuid "7d7a1af1-552c-4713-8579-2975926d546a")
 		)
 		(pin "6"
-			(uuid "d1bb7cfc-8f3c-44eb-87ad-52d7aaeb6daf")
+			(uuid "f5fc7753-257a-42fd-af0b-29668b70d5c0")
 		)
 		(pin "7"
-			(uuid "8105b2d7-233a-467b-963d-f99744092214")
+			(uuid "45d586b1-9782-4187-8e4c-850f3988bbb2")
 		)
 		(pin "8"
 			(uuid "a65dd2a6-1211-4bf4-8e26-eaa615301f87")
@@ -6418,10 +6418,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "689aa365-7bf4-40e2-93b9-804482fa86c9")
+			(uuid "ae98b60a-f142-437b-96c7-05e727ac38d5")
 		)
 		(pin "1"
-			(uuid "fb432e05-a77c-435b-b93a-b82dac454902")
+			(uuid "777f6692-c587-4210-8261-2f273026f304")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -6498,10 +6498,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "64c288b1-e148-4cab-93d5-5adbf2bb8b33")
+			(uuid "148f9780-d11e-4dc3-b27f-9e37241eb1b3")
 		)
 		(pin "1"
-			(uuid "da98bd34-6b7a-4a98-8d1d-38dc1120980a")
+			(uuid "7508f3ef-95d7-49dc-997b-6786eb66c936")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -6524,7 +6524,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eceb6c5a-6da2-4afe-81cc-d566c247b887")
-		(property "Reference" "R5"
+		(property "Reference" "R25"
 			(at 127 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6580,15 +6580,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "c45c4f7f-117a-41f3-967c-f3bf3a7ec3e4")
+			(uuid "71d0389d-2384-4ff5-9c43-70c5989d3f98")
 		)
 		(pin "1"
-			(uuid "930ae8fe-18b9-40dd-b5b5-9ebd17bdca9d")
+			(uuid "7496ea1f-ceda-4bb7-9382-de19c6fd4b09")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R5")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -6606,7 +6606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edeed954-bac7-423f-8a7a-5dfb345b9999")
-		(property "Reference" "R3"
+		(property "Reference" "R23"
 			(at 119.38 53.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6662,15 +6662,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "7e38830f-67ef-4e10-acae-a296ec43bf85")
+			(uuid "bf632f46-2513-4493-9f45-ba2f68aecfd7")
 		)
 		(pin "2"
-			(uuid "3892994e-b638-47c8-afe9-77c38ad7a2c7")
+			(uuid "139a759d-92c3-4219-a03c-271d4624d97d")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R3")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -6743,7 +6743,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5220fdda-0415-4160-9806-20b8a670b88f")
+			(uuid "7a745d69-7ae5-4fdc-af54-de8a7be27949")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -6822,7 +6822,7 @@
 			)
 		)
 		(pin "4"
-			(uuid "562ba095-711b-42a1-805a-06c0e7ff8f9b")
+			(uuid "edf5d332-1d87-4bd4-b51e-93cf673b77bc")
 		)
 		(pin "5"
 			(uuid "39049c87-533a-4800-8184-bac5e9e4576e")
@@ -6840,7 +6840,7 @@
 			(uuid "a522df22-4a94-4d4b-95e8-4419e5344ce4")
 		)
 		(pin "8"
-			(uuid "cbc41f2a-4498-4fb9-a3c9-8a5f80d1445b")
+			(uuid "42e1ad54-bad8-4d93-816c-1dbd41c221ea")
 		)
 		(pin "3"
 			(uuid "b3e9db19-f5bc-4ee1-b2f1-9643076b2dd0")
@@ -6922,10 +6922,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "5f7a86b7-d88b-404c-bade-18b6748ab4a2")
+			(uuid "9c82091b-c859-445b-a291-4584c0eb06fa")
 		)
 		(pin "1"
-			(uuid "b45d2166-c484-49f2-973d-727a58aa248a")
+			(uuid "34ac4342-9804-4d23-bc56-c0e6443ae824")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -7004,10 +7004,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "8444e0fe-dbbe-4256-8fb9-17e5b6d393d1")
+			(uuid "59d4b549-13b9-4022-a3a9-e313d222a40b")
 		)
 		(pin "1"
-			(uuid "31e624d7-9f08-40c4-b2af-480ecca9c0e4")
+			(uuid "948db1a7-8ea8-4dff-83a5-96ed1c1f0e6e")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -7090,10 +7090,10 @@
 			(uuid "39049c87-533a-4800-8184-bac5e9e4576f")
 		)
 		(pin "1"
-			(uuid "fe4c6c38-b1bc-4cfc-a658-f5f4bde51d89")
+			(uuid "fe028f8d-feb3-4c79-9cba-487c7ef98308")
 		)
 		(pin "2"
-			(uuid "d59a23a8-6fc2-4d91-bbaa-ed417fbc4330")
+			(uuid "5685f7d0-c48f-47e8-828c-52262c0a460c")
 		)
 		(pin "6"
 			(uuid "de30115c-7fc5-4faa-97f6-bb6292b67940")
@@ -7105,7 +7105,7 @@
 			(uuid "a65dd2a6-1211-4bf4-8e26-eaa615301f86")
 		)
 		(pin "3"
-			(uuid "9da56dc1-170d-419c-b75e-c51dd1a70c48")
+			(uuid "b28dd544-a094-4859-88ea-21982648c757")
 		)
 		(instances
 			(project "musical_led_driver"
@@ -7182,10 +7182,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "f7bcf136-6f87-4afb-9150-c2a5c39520d9")
+			(uuid "be82b3cc-9fb8-4f12-82b3-592b4bc04e44")
 		)
 		(pin "1"
-			(uuid "81b43842-5028-46f9-8321-93da256f2115")
+			(uuid "6df80435-01e6-4849-a64d-c85dd043a01c")
 		)
 		(instances
 			(project "musical_led_driver"
