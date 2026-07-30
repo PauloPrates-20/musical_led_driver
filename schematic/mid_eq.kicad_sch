@@ -1113,12 +1113,6 @@
 		(uuid "9ad9ac49-944d-4c72-843e-62fd7fb48922")
 	)
 	(junction
-		(at 29.21 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "afa53240-e40f-4e1f-ae26-cb9585ae5035")
-	)
-	(junction
 		(at 80.01 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1141,12 +1135,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d10ed6a6-33f2-4400-91a9-26e6efd7d3b1")
-	)
-	(junction
-		(at 29.21 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d217d8c5-217d-4284-b095-2f356b63ae9e")
 	)
 	(junction
 		(at 128.27 114.3)
@@ -1402,7 +1390,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 48.26) (xy 29.21 49.53)
+			(xy 29.21 48.26) (xy 29.21 52.07)
 		)
 		(stroke
 			(width 0)
@@ -1672,16 +1660,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 31.75) (xy 33.02 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73514897-09f5-49e4-ac31-54e0bed58ba6")
-	)
-	(wire
-		(pts
 			(xy 109.22 43.18) (xy 116.84 43.18)
 		)
 		(stroke
@@ -1722,16 +1700,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 49.53) (xy 33.02 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "82b65b13-27c8-40d6-9035-4c52f331b2b2")
-	)
-	(wire
-		(pts
 			(xy 111.76 116.84) (xy 111.76 120.65)
 		)
 		(stroke
@@ -1762,7 +1730,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 29.21) (xy 29.21 31.75)
+			(xy 29.21 29.21) (xy 29.21 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2042,16 +2010,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 31.75) (xy 29.21 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c5edd7c1-dbf1-4d9e-9e98-24a7b635d895")
-	)
-	(wire
-		(pts
 			(xy 128.27 114.3) (xy 130.81 114.3)
 		)
 		(stroke
@@ -2129,16 +2087,6 @@
 			(type default)
 		)
 		(uuid "d5a17aee-1ae2-41aa-a6e0-0e4f38754ac3")
-	)
-	(wire
-		(pts
-			(xy 29.21 49.53) (xy 29.21 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d694ae62-40cb-439c-8aa2-2b30688c87a9")
 	)
 	(wire
 		(pts
@@ -2320,17 +2268,6 @@
 		)
 		(uuid "ff7da592-0ba7-4c00-85b2-fb5d2ce14e05")
 	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 33.02 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "04f241c3-6304-45bf-90a0-8f78e239050e")
-	)
 	(hierarchical_label "AUDIO_IN"
 		(shape input)
 		(at 59.69 43.18 180)
@@ -2341,17 +2278,6 @@
 			(justify right)
 		)
 		(uuid "19669089-8d77-4346-b17f-eb2517e9cb15")
-	)
-	(hierarchical_label "+5V"
-		(shape input)
-		(at 33.02 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c9a81e34-8a85-4766-abdb-9b4078f92ac5")
 	)
 	(hierarchical_label "MID_OUT"
 		(shape output)

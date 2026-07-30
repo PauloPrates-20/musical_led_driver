@@ -924,18 +924,6 @@
 		(color 0 0 0 0)
 		(uuid "075274fc-66ab-4967-bc2c-a4b410ddad42")
 	)
-	(junction
-		(at 148.59 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1aeabd1a-ba64-427c-9938-be03be1df89e")
-	)
-	(junction
-		(at 148.59 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9536ec23-b8ea-4b73-8d2c-ad29a6f95fbf")
-	)
 	(wire
 		(pts
 			(xy 148.59 105.41) (xy 148.59 107.95)
@@ -958,7 +946,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 88.9) (xy 148.59 91.44)
+			(xy 148.59 88.9) (xy 148.59 93.98)
 		)
 		(stroke
 			(width 0)
@@ -978,33 +966,13 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 91.44) (xy 153.67 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c95cc180-e579-4c9e-87b4-61c5f5d2d640")
-	)
-	(wire
-		(pts
-			(xy 148.59 118.11) (xy 148.59 121.92)
+			(xy 148.59 118.11) (xy 148.59 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d1474f23-8859-4d61-bed8-fa04168ae7b9")
-	)
-	(wire
-		(pts
-			(xy 148.59 121.92) (xy 148.59 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d38247bc-e032-4890-9470-51398bdbd2c5")
 	)
 	(wire
 		(pts
@@ -1015,48 +983,6 @@
 			(type default)
 		)
 		(uuid "ed795065-47de-4e29-9f3a-3f6c91df610e")
-	)
-	(wire
-		(pts
-			(xy 148.59 91.44) (xy 148.59 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f79b5cfb-6e99-422f-b8a4-52278b0fba04")
-	)
-	(wire
-		(pts
-			(xy 148.59 121.92) (xy 152.4 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fea2c639-b8d5-4db9-b29d-20734c3af16a")
-	)
-	(hierarchical_label "VCC"
-		(shape input)
-		(at 153.67 91.44 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1b73673e-f383-4772-a2c3-b86ae8b1706c")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 152.4 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "42a8bfea-541b-49e2-9e04-e403ce82f089")
 	)
 	(hierarchical_label "PWM"
 		(shape input)

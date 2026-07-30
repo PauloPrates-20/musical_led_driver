@@ -1071,12 +1071,6 @@
 		(uuid "800fdbc2-468b-47fd-b545-e598926643f3")
 	)
 	(junction
-		(at 36.83 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "86fcd499-17c7-4ecd-8c49-fe983ae04a25")
-	)
-	(junction
 		(at 124.46 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1123,12 +1117,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d668dc1a-9846-4a2b-ab4f-ec9e80e9c6ff")
-	)
-	(junction
-		(at 36.83 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ddead906-c526-4cd1-92be-0dcd0bd9453a")
 	)
 	(junction
 		(at 196.85 50.8)
@@ -1242,16 +1230,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 53.34) (xy 36.83 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12d0aaf7-6f77-4d40-80bc-099d5b902838")
-	)
-	(wire
-		(pts
 			(xy 124.46 44.45) (xy 124.46 48.26)
 		)
 		(stroke
@@ -1289,16 +1267,6 @@
 			(type default)
 		)
 		(uuid "20cb6f41-acfb-4704-bdbf-f8de09f7826b")
-	)
-	(wire
-		(pts
-			(xy 36.83 54.61) (xy 40.64 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "231c4d48-8efd-43fd-9a54-d1bb93f129d6")
 	)
 	(wire
 		(pts
@@ -1592,7 +1560,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 34.29) (xy 36.83 36.83)
+			(xy 36.83 34.29) (xy 36.83 38.1)
 		)
 		(stroke
 			(width 0)
@@ -1672,16 +1640,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 36.83) (xy 36.83 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "712dd8b3-9903-4f27-b360-448dfc5c8070")
-	)
-	(wire
-		(pts
 			(xy 156.21 50.8) (xy 158.75 50.8)
 		)
 		(stroke
@@ -1699,16 +1657,6 @@
 			(type default)
 		)
 		(uuid "75a55300-faab-416c-9afe-93c5e87b54d2")
-	)
-	(wire
-		(pts
-			(xy 36.83 36.83) (xy 40.64 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76943aef-293d-4362-bda6-6edccb8b5451")
 	)
 	(wire
 		(pts
@@ -1812,7 +1760,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 54.61) (xy 36.83 57.15)
+			(xy 36.83 53.34) (xy 36.83 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2341,28 +2289,6 @@
 			(justify left)
 		)
 		(uuid "69a7318a-37e5-46d2-a258-f5700fc04584")
-	)
-	(hierarchical_label "GND"
-		(shape input)
-		(at 40.64 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b3ca8688-2981-4fe7-8952-284ed8ca2853")
-	)
-	(hierarchical_label "+5V"
-		(shape input)
-		(at 40.64 36.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d04e9991-4741-4a58-a2c3-41bc4cecbc24")
 	)
 	(symbol
 		(lib_id "power:GND")
