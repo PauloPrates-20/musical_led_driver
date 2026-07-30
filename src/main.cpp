@@ -1,18 +1,15 @@
 #include <Arduino.h>
+#include "config.h"
+#include "rgb_controller.h"
 
-// put function declarations here:
-int myFunction(int, int);
+RGBController rgb(R_GATE, G_GATE, B_GATE);
 
 void setup() {
-  // put your setup code here, to run once:
-  int result = myFunction(2, 3);
+    pinMode(DETECT_PIN, INPUT_PULLUP);
+    digitalWrite(DETECT_PIN, HIGH);
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
-}
-
-// put function definitions here:
-int myFunction(int x, int y) {
-  return x + y;
+    // put your main code here, to run repeatedly:
+    rgb.idle(30);
 }
