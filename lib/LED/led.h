@@ -19,6 +19,9 @@ public:
     LED(uint8_t pin);
     void increase(uint8_t value = 1);
     void decrease(uint8_t value = 1);
+    void on();
+    void off();
+    void write(uint8_t val);
     uint8_t get_power();
     bool is_full();
     bool is_empty();

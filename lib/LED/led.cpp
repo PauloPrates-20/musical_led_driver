@@ -25,6 +25,28 @@ void LED::decrease(uint8_t value) {
     _update_state(DECR);
 }
 
+void LED::on() {
+    analogWrite(_pin, _max_power);
+    _state = ON;
+}
+
+void LED::off() {
+    analogWrite(_pin, 0);
+    _state = OFF;
+}
+
+void LED::write(uint8_t val) {
+    static uint8_t last = 0;
+
+    analogWrite(_pin, val);
+
+    if(val == 0) _state = OFF;
+    else if(val == _max_power) _state = ON;
+    else _state = val >= last? INCREASING : DECREASING;
+
+    last = val;
+}
+
 void LED::_update_state(LedDir dir) {
     _empty = _power == 0;
     _full = _power == _max_power;

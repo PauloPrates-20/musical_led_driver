@@ -42,3 +42,33 @@ void RGBController::idle(uint64_t interval_ms) {
         last = millis();
     }
 }
+
+void RGBController::on() {
+    _r.on();
+    _g.on();
+    _b.on();
+}
+
+void RGBController::off() {
+    _r.off();
+    _g.off();
+    _b.off();
+}
+
+void RGBController::red(uint8_t val) {
+    _r.write(val);
+}
+
+void RGBController::green(uint8_t val) {
+    _g.write(val);
+}
+
+void RGBController::blue(uint8_t val) {
+    _b.write(val);
+}
+
+void RGBController::write(uint8_t r, uint8_t g, uint8_t b) {
+    red(r);
+    green(g);
+    blue(b);
+}
