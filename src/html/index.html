@@ -297,21 +297,50 @@
     `;
         }
 
-        function sliderEvent() {
+        function rgbSliderEvent() {
             updateSlider(this);
-            document.getElementById(this.id + "-val").textContent = this.value + (this.id == "bright" ? " %" : this.id == "interval" ? " ms" : "");
+            document.getElementById(this.id + "-val").textContent = this.value;
         }
 
-        r.addEventListener('input', sliderEvent);
+        function intervalSliderEvent() {
+            updateSlider(this);
+            document.getElementById(this.id + "-val").textContent = this.value + " ms";
+            fetch("/interval?val=" + this.value);
+        }
+
+        function brightnessSliderEvent() {
+            updateSlider(this);
+            document.getElementById(this.id + "-val").textContent = this.value + "%";
+            fetch("/brightness?val=" + this.value);
+        }
+
+        r.addEventListener('input', rgbSliderEvent);
         updateSlider(r);
-        g.addEventListener('input', sliderEvent);
+        g.addEventListener('input', rgbSliderEvent);
         updateSlider(g);
-        b.addEventListener('input', sliderEvent);
+        b.addEventListener('input', rgbSliderEvent);
         updateSlider(b);
-        bright.addEventListener('input', sliderEvent);
+        bright.addEventListener('input', brightnessSliderEvent);
         updateSlider(bright);
-        interval.addEventListener('input', sliderEvent);
+        interval.addEventListener('input', intervalSliderEvent);
         updateSlider(interval);
+
+        fetch("/interval")
+            .then(res => res.text())
+            .then(value => {
+                interval.value = value;
+                document.getElementById(interval.id + "-val").textContent = value + " ms";
+                updateSlider(interval);
+            });
+
+        fetch("/mode")
+            .then(res => res.text())
+            .then(value => {
+                mode = modes[buttons[value].id];
+                setActive(value);
+                currFunc.textContent = mode.toUpperCase();
+                mode != modes["rgb"] ? hueSlider.classList.add("hidden") : hueSlider.classList.remove("hidden");
+            });
     </script>
 </body>
 

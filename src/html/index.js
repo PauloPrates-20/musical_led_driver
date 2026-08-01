@@ -20,19 +20,21 @@ const bright = document.getElementById("bright");
 const interval = document.getElementById("interval");
 
 function setActive(index) {
-    for(let i = 0; i < buttons.length; i++) {
-        i == index? buttons[i].classList.add("button-active") : buttons[i].classList.remove("button-active");
+    for (let i = 0; i < buttons.length; i++) {
+        i == index ? buttons[i].classList.add("button-active") : buttons[i].classList.remove("button-active");
     }
 }
 
-for(let i = 0; i < buttons.length; i++) {
+for (let i = 0; i < buttons.length; i++) {
     const button = buttons[i];
     button.addEventListener('click', function () {
         setActive(i);
         mode = modes[this.id];
         currFunc.textContent = mode.toUpperCase();
-        mode != modes["rgb"]? hueSlider.classList.add("hidden") : hueSlider.classList.remove("hidden");
-        fetch("/mode/" + i);
+        mode != modes["rgb"] ? hueSlider.classList.add("hidden") : hueSlider.classList.remove("hidden");
+        try {
+            fetch("/mode/" + i);
+        } catch(e) {}
     });
 }
 
@@ -51,18 +53,55 @@ function updateSlider(slider) {
     `;
 }
 
-function sliderEvent() {
+function rgbSliderEvent() {
     updateSlider(this);
-    document.getElementById(this.id + "-val").textContent = this.value + (this.id == "bright"? " %" : this.id == "interval"? " ms" : "");
+    document.getElementById(this.id + "-val").textContent = this.value;
 }
 
-r.addEventListener('input', sliderEvent);
+function intervalSliderEvent() {
+    updateSlider(this);
+    document.getElementById(this.id + "-val").textContent = this.value + " ms";
+    try {
+        fetch("/interval?val=" + this.value);
+    } catch(e) {}
+}
+
+function brightnessSliderEvent() {
+    updateSlider(this);
+    document.getElementById(this.id + "-val").textContent = this.value + "%";
+    try {
+        fetch("/brightness?val=" + this.value);
+    } catch(e) {}
+}
+
+r.addEventListener('input', rgbSliderEvent);
 updateSlider(r);
-g.addEventListener('input', sliderEvent);
+g.addEventListener('input', rgbSliderEvent);
 updateSlider(g);
-b.addEventListener('input', sliderEvent);
+b.addEventListener('input', rgbSliderEvent);
 updateSlider(b);
-bright.addEventListener('input', sliderEvent);
+bright.addEventListener('input', brightnessSliderEvent);
 updateSlider(bright);
-interval.addEventListener('input', sliderEvent);
+interval.addEventListener('input', intervalSliderEvent);
 updateSlider(interval);
+
+try {
+    fetch("/interval")
+        .then(res => res.text())
+        .then(value => {
+            interval.value = value;
+            document.getElementById(interval.id + "-val").textContent = value + " ms";
+            updateSlider(interval);
+        });
+} catch(e) {}
+
+try {
+    fetch("/mode")
+        .then(res => res.text())
+        .then(value => {
+            mode = modes[buttons[value].id];
+            setActive(value);
+            currFunc.textContent = mode.toUpperCase();
+            mode != modes["rgb"] ? hueSlider.classList.add("hidden") : hueSlider.classList.remove("hidden");
+        });
+} catch(e) {}

@@ -89,16 +89,16 @@ ControllerModes RGBController::getMode() {
     return _mode;
 }
 
-void RGBController::setInterval(uint64_t interval_ms) {
-    _interval = interval_ms;
+void RGBController::setInterval(uint8_t interval_ms) {
+    _interval = min(250, (int)interval_ms);
 }
 
-uint64_t RGBController::getInterval() {
+uint8_t RGBController::getInterval() {
     return _interval;
 }
 
 void RGBController::setBrightness(uint8_t brightness) {
-    _bright = brightness;
+    _bright = min(255, (int)brightness);
 }
 
 uint8_t RGBController::getBrightness() {
@@ -122,9 +122,7 @@ void RGBController::loop() {
 
 void RGBController::reset() {
     _mode = MODE_IDLE;
-    _bright = 255;
     _cycle = RED;
-    _interval = 10;
     _r.reset();
     _g.reset();
     _b.reset();
