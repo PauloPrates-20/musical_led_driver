@@ -5,6 +5,7 @@ const modes = {
     blue: "blue",
     white: "white",
     rgb: "rgb",
+    music: "music",
     off: "off",
 };
 
@@ -31,6 +32,7 @@ for(let i = 0; i < buttons.length; i++) {
         mode = modes[this.id];
         currFunc.textContent = mode.toUpperCase();
         mode != modes["rgb"]? hueSlider.classList.add("hidden") : hueSlider.classList.remove("hidden");
+        fetch("/mode/" + i);
     });
 }
 

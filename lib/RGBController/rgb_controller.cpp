@@ -1,14 +1,27 @@
 #include <Arduino.h>
 #include "rgb_controller.h"
 
-RGBController::RGBController(uint8_t r, uint8_t g, uint8_t b) :
-    _r(r), _g(g), _b(b), _cycle(RED) {}
+using LEDFunc = void (RGBController::*)();
 
-void RGBController::idle(uint64_t interval_ms) {
+LEDFunc functions[ControllerModes::MODE_COUNT] = {
+    &RGBController::idle,
+    &RGBController::red,
+    &RGBController::green,
+    &RGBController::blue,
+    &RGBController::on,
+    &RGBController::idle,
+    &RGBController::idle,
+    &RGBController::off,
+};
+
+RGBController::RGBController(uint8_t r, uint8_t g, uint8_t b) :
+    _r(r), _g(g), _b(b), _cycle(RED), _mode(MODE_IDLE), _interval(10) {}
+
+void RGBController::idle() {
     static uint64_t last = 0;
     uint8_t var = 5;
 
-    if(millis() - last >= interval_ms) {
+    if(millis() - last >= _interval) {
         switch(_cycle) {
             case RED:
                 if(_r.get_state() == OFF || _r.get_state() == INCREASING) {
@@ -55,20 +68,48 @@ void RGBController::off() {
     _b.off();
 }
 
-void RGBController::red(uint8_t val) {
-    _r.write(val);
+void RGBController::red() {
+    _r.write(_bright);
 }
 
-void RGBController::green(uint8_t val) {
-    _g.write(val);
+void RGBController::green() {
+    _g.write(_bright);
 }
 
-void RGBController::blue(uint8_t val) {
-    _b.write(val);
+void RGBController::blue() {
+    _b.write(_bright);
+}
+
+void RGBController::setMode(ControllerModes mode) {
+    _mode = mode;
+}
+
+ControllerModes RGBController::getMode() {
+    return _mode;
+}
+
+void RGBController::setInterval(uint64_t interval_ms) {
+    _interval = interval_ms;
+}
+
+uint64_t RGBController::getInterval() {
+    return _interval;
+}
+
+void RGBController::setBrightness(uint8_t brightness) {
+    _bright = brightness;
+}
+
+uint8_t RGBController::getBrightness() {
+    return _bright;
 }
 
 void RGBController::write(uint8_t r, uint8_t g, uint8_t b) {
-    red(r);
-    green(g);
-    blue(b);
+    red();
+    green();
+    blue();
+}
+
+void RGBController::loop() {
+    (this->*functions[_mode])();
 }
