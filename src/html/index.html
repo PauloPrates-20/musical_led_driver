@@ -8,10 +8,10 @@
     <title>MUSILED</title>
 </head>
 <body>
-    <aside class="func-selector">
+    <aside id="func-panel">
         <h3>MODES</h3>
         <div class="button-container">
-            <button id="default" class="func-button">DEFAULT</button>
+            <button id="default" class="func-button button-active">DEFAULT</button>
             <button id="red" class="func-button">RED</button>
             <button id="green" class="func-button">GREEN</button>
             <button id="blue" class="func-button">BLUE</button>
@@ -20,22 +20,46 @@
             <button id="off" class="func-button">OFF</button>
         </div>
     </aside>
-    <main>
-        <h3>CURRENT MODE</h3>
-        <p id="curr-func">DEFAULT</p>
-        <div id="hue" class="hidden">
-            <h3>HUE</h3>
-            <div>
-                <div>
-                    <p>R: <input class="slider" type="range" name="r-hue" id="r-hue" value="127" min="0" max="255" /> <span id="r-hue-val">127</span></p>
-                </div>
-                <div>
-                    <p>G: <input class="slider" type="range" name="g-hue" id="g-hue" value="127" min="0" max="255" /> <span id="g-hue-val">127</span></p>
-                </div>
-                <div>
-                    <p>B: <input class="slider" type="range" name="b-rue" id="b-hue" value="127" min="0" max="255" /> <span id="b-hue-val">127</span></p>
-                </div>
+    <main id="info">
+        <div id="mode-info">
+            <h3>CURRENT MODE</h3>
+            <div id="curr-func-border">
+                <p id="curr-func">DEFAULT</p>
             </div>
+        </div>
+        <div id="control">
+            <h3>CONTROL</h3>
+            <div>
+                <p class="slider-label">
+                    BRIGHTNESS
+                    <input type="range" min="0" max="100" value="100" class="slider" name="bright" id="bright" />
+                    <span id="bright-val">100%</span>
+                </p>
+            </div>
+            <div>
+                <p class="slider-label">
+                    INTERVAL
+                    <input type="range" min="10" max="250" value="10" class="slider" name="interval" id="interval" />
+                    <span id="interval-val">10 ms</span>
+                </p>
+            </div>
+            <div id="hue" class="hidden">
+                <h4>HUE</h4>
+                <div>
+                        <p class="slider-label">
+                            R <input class="slider" type="range" name="r-hue" id="r-hue" value="127" min="0" max="255" />
+                            <span id="r-hue-val">127</span>
+                        </p>
+                        <p class="slider-label">
+                            G <input class="slider" type="range" name="g-hue" id="g-hue" value="127" min="0" max="255" />
+                            <span id="g-hue-val">127</span>
+                        </p>
+                        <p class="slider-label">
+                            B <input class="slider" type="range" name="b-rue" id="b-hue" value="127" min="0" max="255" />
+                            <span id="b-hue-val">127</span>
+                        </p>
+                </div>
+        </div>
         </div>
     </main>
 </body>
