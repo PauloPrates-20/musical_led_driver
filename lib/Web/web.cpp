@@ -10,34 +10,42 @@ void handleRoot() {
 }
 
 void handleModeIdle() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_IDLE);
 }
 
 void handleModeRed() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_RED);
 }
 
 void handleModeGreen() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_GREEN);
 }
 
 void handleModeBlue() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_BLUE);
 }
 
 void handleModeWhite() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_WHITE);
 }
 
 void handleModeRGB() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_RGB);
 }
 
 void handleModeMusic() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_MUSIC);
 }
 
 void handleModeOff() {
+    rgb.reset();
     rgb.setMode(ControllerModes::MODE_OFF);
 }
 

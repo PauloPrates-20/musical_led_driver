@@ -39,6 +39,7 @@ public:
     uint64_t getInterval();
     ControllerModes getMode();
     void loop();
+    void reset();
 
 private:
     LED _r, _g, _b;

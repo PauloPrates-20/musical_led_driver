@@ -26,6 +26,7 @@ public:
     bool is_full();
     bool is_empty();
     LedStates get_state();
+    void reset();
     
 private:
     void _update_state(LedDir dir);

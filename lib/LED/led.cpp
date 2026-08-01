@@ -76,3 +76,11 @@ bool LED::is_full() {
 LedStates LED::get_state() {
     return _state;
 }
+
+void LED::reset() {
+    _power = 0;
+    _state = OFF;
+    _empty = true;
+    _full = false;
+    analogWrite(_pin, _power);
+}
