@@ -984,7 +984,7 @@
 		)
 		(uuid "ed795065-47de-4e29-9f3a-3f6c91df610e")
 	)
-	(hierarchical_label "PWM"
+	(hierarchical_label "GATE"
 		(shape input)
 		(at 137.16 115.57 180)
 		(effects

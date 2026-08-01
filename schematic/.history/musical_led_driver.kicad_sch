@@ -5214,7 +5214,7 @@
 		)
 		(pin "AUDIO_IN" input
 			(at 134.62 25.4 180)
-			(uuid "3482f671-cde5-4e3e-99b1-41aa239344ad")
+			(uuid "b3256ade-acc8-4530-83de-f298122501d7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5222,9 +5222,9 @@
 				(justify left)
 			)
 		)
-		(pin "BASS_OUT" output
+		(pin "OUT" output
 			(at 162.56 25.4 0)
-			(uuid "48161e6f-2d1f-4106-94ea-3297a611c69a")
+			(uuid "2c455a13-21c6-48f6-9a1f-cffd99668d6f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5280,7 +5280,7 @@
 		)
 		(pin "AUDIO_IN" input
 			(at 134.62 39.37 180)
-			(uuid "c1ae1c3c-5d89-4a2d-b21c-be9c1a14e24f")
+			(uuid "e9aa667b-5703-4fe8-8840-e1d69d4a61f1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5288,9 +5288,9 @@
 				(justify left)
 			)
 		)
-		(pin "MID_OUT" output
+		(pin "OUT" output
 			(at 162.56 39.37 0)
-			(uuid "db701ad2-eb42-470a-8cf7-dff499c2a598")
+			(uuid "7e5f8911-f153-487d-840f-391bf3682369")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5354,7 +5354,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWM" input
+		(pin "GATE" input
 			(at 209.55 39.37 180)
 			(uuid "0da7b7d8-ba61-4bf0-b631-c53ab9e1e3db")
 			(effects
@@ -5420,7 +5420,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWM" input
+		(pin "GATE" input
 			(at 209.55 25.4 180)
 			(uuid "57593401-0741-47f9-bd8f-b7be401fedc3")
 			(effects
@@ -5478,7 +5478,7 @@
 		)
 		(pin "AUDIO_IN" input
 			(at 134.62 54.61 180)
-			(uuid "07e09130-1cc9-44d7-8310-7053a8f809da")
+			(uuid "bb025b0a-beb0-4b27-bd51-2bed2e3673e5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5486,9 +5486,9 @@
 				(justify left)
 			)
 		)
-		(pin "HIGH_OUT" output
+		(pin "OUT" output
 			(at 162.56 54.61 0)
-			(uuid "62fda5ff-1c52-4a14-a20c-df92a24ec29b")
+			(uuid "bfff5ed5-957f-46cc-b73d-a32650871e75")
 			(effects
 				(font
 					(size 1.27 1.27)
