@@ -9,13 +9,14 @@ LEDFunc functions[ControllerModes::MODE_COUNT] = {
     &RGBController::green,
     &RGBController::blue,
     &RGBController::on,
-    &RGBController::idle,
+    &RGBController::write,
     &RGBController::idle,
     &RGBController::off,
 };
 
 RGBController::RGBController(uint8_t r, uint8_t g, uint8_t b) :
-    _r(r), _g(g), _b(b), _cycle(RED), _mode(MODE_IDLE), _interval(10), _bright(255) {}
+    _r(r), _g(g), _b(b), _cycle(RED), _mode(MODE_IDLE), _interval(10), _bright(1.0f),
+    _hue(HueValues{.r = 255, .g = 255, .b = 255}) {}
 
 void RGBController::idle() {
     uint8_t var = 5;
@@ -23,27 +24,27 @@ void RGBController::idle() {
     switch(_cycle) {
         case RED:
             if(_r.get_state() == OFF || _r.get_state() == INCREASING) {
-                _r.increase(var);
+                _r.increase(var, _bright);
             } else if(_r.get_state() == ON || _r.get_state() == DECREASING) {
-                _r.decrease(var);
+                _r.decrease(var, _bright);
             }
 
             if(_r.get_state() == OFF) _cycle = GREEN;
             break;
         case GREEN:
             if(_g.get_state() == OFF || _g.get_state() == INCREASING) {
-                _g.increase(var);
+                _g.increase(var, _bright);
             } else if(_g.get_state() == ON || _g.get_state() == DECREASING) {
-                _g.decrease(var);
+                _g.decrease(var, _bright);
             }
 
             if(_g.get_state() == OFF) _cycle = BLUE;
             break;
         case BLUE:
             if(_b.get_state() == OFF || _b.get_state() == INCREASING) {
-                _b.increase(var);
+                _b.increase(var, _bright);
             } else if(_b.get_state() == ON || _b.get_state() == DECREASING) {
-                _b.decrease(var);
+                _b.decrease(var, _bright);
             }
 
             if(_b.get_state() == OFF) _cycle = RED;
@@ -52,6 +53,9 @@ void RGBController::idle() {
 }
 
 void RGBController::on() {
+    _r.set_max_power((uint8_t)(255*_bright));
+    _g.set_max_power((uint8_t)(255*_bright));
+    _b.set_max_power((uint8_t)(255*_bright));
     _r.on();
     _g.on();
     _b.on();
@@ -64,21 +68,21 @@ void RGBController::off() {
 }
 
 void RGBController::red() {
-    _r.write(_bright);
+    _r.write((uint8_t)(_r.get_max_power()*_bright));
     _g.off();
     _b.off();
 }
 
 void RGBController::green() {
     _r.off();
-    _g.write(_bright);
+    _g.write((uint8_t)(_g.get_max_power()*_bright));
     _b.off();
 }
 
 void RGBController::blue() {
     _r.off();
     _g.off();
-    _b.write(_bright);
+    _b.write((uint8_t)(_b.get_max_power()*_bright));
 }
 
 void RGBController::setMode(ControllerModes mode) {
@@ -97,18 +101,42 @@ uint8_t RGBController::getInterval() {
     return _interval;
 }
 
-void RGBController::setBrightness(uint8_t brightness) {
-    _bright = min(255, (int)brightness);
+void RGBController::setBrightness(float brightness) {
+    _bright = min(1.0f, brightness);
 }
 
-uint8_t RGBController::getBrightness() {
+float RGBController::getBrightness() {
     return _bright;
 }
 
-void RGBController::write(uint8_t r, uint8_t g, uint8_t b) {
-    red();
-    green();
-    blue();
+void RGBController::setRedHue(uint8_t val) {
+    _hue.r = min(_r.get_max_power(), val);
+}
+
+void RGBController::setGreenHue(uint8_t val) {
+    _hue.g = min(_g.get_max_power(), val);
+}
+
+void RGBController::setBlueHue(uint8_t val) {
+    _hue.b = min(_b.get_max_power(), val);
+}
+
+uint8_t RGBController::getRedHue() {
+    return _hue.r;
+}
+
+uint8_t RGBController::getGreenHue() {
+    return _hue.g;
+}
+
+uint8_t RGBController::getBlueHue() {
+    return _hue.b;
+}
+
+void RGBController::write() {
+    _r.write((uint8_t)(_hue.r*_bright));
+    _g.write((uint8_t)(_hue.g*_bright));
+    _b.write((uint8_t)(_hue.b*_bright));
 }
 
 void RGBController::loop() {

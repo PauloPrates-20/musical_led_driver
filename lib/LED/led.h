@@ -17,8 +17,8 @@ enum LedDir {
 class LED {
 public:
     LED(uint8_t pin);
-    void increase(uint8_t value = 1);
-    void decrease(uint8_t value = 1);
+    void increase(uint8_t value = 1, float scale = 1.0f);
+    void decrease(uint8_t value = 1, float scale = 1.0f);
     void on();
     void off();
     void write(uint8_t val);
@@ -27,6 +27,8 @@ public:
     bool is_empty();
     LedStates get_state();
     void reset();
+    void set_max_power(uint8_t max);
+    uint8_t get_max_power();
     
 private:
     void _update_state(LedDir dir);

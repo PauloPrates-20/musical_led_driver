@@ -5,7 +5,8 @@ body {
     background-color: var(--bg);
     margin: 0;
     padding: 0;
-    color: var(--text)
+    color: var(--text);
+    user-select: none;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -135,7 +136,8 @@ h1, h2, h3, h4, h5, h6 {
     padding: 5px 12px;
     border-radius: 5px;
     box-shadow: var(--glow);
-    color: var(--text)
+    color: var(--text);
+    margin: 0 5px;
 }
 
 .slider {

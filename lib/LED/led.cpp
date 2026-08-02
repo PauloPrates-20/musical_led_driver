@@ -9,19 +9,15 @@ LED::LED(uint8_t pin) :
     analogWrite(_pin, 0);
 }
 
-void LED::increase(uint8_t value) {
-    if(_power == _max_power) return;
-
+void LED::increase(uint8_t value, float scale) {
     _power = min(_power + value, (int)_max_power);
-    analogWrite(_pin, _power);
+    analogWrite(_pin, map(_power, 0, _max_power, 0, (uint8_t)(_max_power*scale)));
     _update_state(INCR);
 }
 
-void LED::decrease(uint8_t value) {
-    if(_power == 0) return;
-
+void LED::decrease(uint8_t value, float scale) {
     _power = max(0, _power - value);
-    analogWrite(_pin, _power);
+    analogWrite(_pin, map(_power, 0, _max_power, 0, (uint8_t)(_max_power*scale)));
     _update_state(DECR);
 }
 
@@ -78,9 +74,18 @@ LedStates LED::get_state() {
 }
 
 void LED::reset() {
+    _max_power = MAX_POWER;
     _power = 0;
     _state = OFF;
     _empty = true;
     _full = false;
     analogWrite(_pin, _power);
+}
+
+void LED::set_max_power(uint8_t max) {
+    _max_power = min(MAX_POWER, (int)max);
+}
+
+uint8_t LED::get_max_power() {
+    return _max_power;
 }

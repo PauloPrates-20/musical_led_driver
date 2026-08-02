@@ -22,6 +22,12 @@ enum ControllerModes {
     MODE_COUNT,
 };
 
+struct HueValues {
+    uint8_t r;
+    uint8_t g;
+    uint8_t b;
+};
+
 class RGBController {
 public:
     RGBController(uint8_t r_pin, uint8_t g_pin, uint8_t b_pin);
@@ -31,22 +37,29 @@ public:
     void red();
     void green();
     void blue();
-    void write(uint8_t r, uint8_t g, uint8_t b);
+    void write();
     void setMode(ControllerModes mode);
     void setInterval(uint8_t interval_ms);
-    void setBrightness(uint8_t brightness);
-    uint8_t getBrightness();
+    void setBrightness(float brightness);
+    float getBrightness();
     uint8_t getInterval();
     ControllerModes getMode();
     void loop();
     void reset();
+    void setRedHue(uint8_t val);
+    void setGreenHue(uint8_t val);
+    void setBlueHue(uint8_t val);
+    uint8_t getRedHue();
+    uint8_t getGreenHue();
+    uint8_t getBlueHue();
 
 private:
     LED _r, _g, _b;
     LedCycles _cycle;
     ControllerModes _mode;
     uint8_t _interval;
-    uint8_t _bright;
+    float _bright;
+    HueValues _hue;
 };
 
 extern RGBController rgb;

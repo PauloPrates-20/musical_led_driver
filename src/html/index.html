@@ -30,14 +30,14 @@
         </div>
         <div id="control">
             <h3>CONTROL</h3>
-            <div>
+            <div id="bright-slider">
                 <p class="slider-label">
                     BRIGHTNESS
                     <input type="range" min="0" max="100" value="100" class="slider" name="bright" id="bright" />
                     <span id="bright-val">100%</span>
                 </p>
             </div>
-            <div>
+            <div id="interval-slider">
                 <p class="slider-label">
                     INTERVAL
                     <input type="range" min="10" max="250" value="10" class="slider" name="interval" id="interval" />
@@ -72,7 +72,8 @@
             background-color: var(--bg);
             margin: 0;
             padding: 0;
-            color: var(--text)
+            color: var(--text);
+            user-select: none;
         }
 
         h1,
@@ -208,7 +209,8 @@
             padding: 5px 12px;
             border-radius: 5px;
             box-shadow: var(--glow);
-            color: var(--text)
+            color: var(--text);
+            margin: 0 5px;
         }
 
         .slider {
@@ -245,14 +247,55 @@
 
     <script>
         const modes = {
-            default: "default",
-            red: "red",
-            green: "green",
-            blue: "blue",
-            white: "white",
-            rgb: "rgb",
-            music: "music",
-            off: "off",
+            default: {
+                text: "default",
+                interval: true,
+                bright: true,
+                hue: false,
+            },
+            red: {
+                text: "red",
+                interval: false,
+                bright: true,
+                hue: false,
+            },
+            green: {
+                text: "green",
+                interval: false,
+                bright: true,
+                hue: false,
+            },
+            blue: {
+                text: "blue",
+                interval: false,
+                bright: true,
+                hue: false,
+            },
+            white: {
+                text: "white",
+                interval: false,
+                bright: true,
+                hue: false,
+            },
+            rgb: {
+                text: "rgb",
+                interval: false,
+                bright: true,
+                hue: true,
+            },
+            music: {
+                text: "music",
+                interval: false,
+                bright: true,
+                hue: false,
+            },
+            off: {
+                text: "off",
+                interval: false,
+                bright: false,
+                hue: false,
+                off: true,
+            },
         };
 
         let mode = modes.default;
@@ -264,6 +307,9 @@
         const b = document.getElementById("b-hue");
         const bright = document.getElementById("bright");
         const interval = document.getElementById("interval");
+        const brightSlider = document.getElementById("bright-slider");
+        const intervalSlider = document.getElementById("interval-slider");
+        const controlDiv = document.getElementById("control");
 
         function setActive(index) {
             for (let i = 0; i < buttons.length; i++) {
@@ -271,14 +317,23 @@
             }
         }
 
+        function checkMode() {
+            currFunc.textContent = mode.text.toUpperCase();
+            !mode.off ? controlDiv.classList.remove("hidden") : controlDiv.classList.add("hidden");
+            mode.bright ? brightSlider.classList.remove("hidden") : brightSlider.classList.add("hidden");
+            mode.interval ? intervalSlider.classList.remove("hidden") : intervalSlider.classList.add("hidden");
+            mode.hue ? hueSlider.classList.remove("hidden") : hueSlider.classList.add("hidden");
+        }
+
         for (let i = 0; i < buttons.length; i++) {
             const button = buttons[i];
             button.addEventListener('click', function () {
                 setActive(i);
                 mode = modes[this.id];
-                currFunc.textContent = mode.toUpperCase();
-                mode != modes["rgb"] ? hueSlider.classList.add("hidden") : hueSlider.classList.remove("hidden");
-                fetch("/mode/" + i);
+                checkMode();
+                try {
+                    fetch("/mode?val=" + i);
+                } catch (e) { }
             });
         }
 
@@ -300,18 +355,25 @@
         function rgbSliderEvent() {
             updateSlider(this);
             document.getElementById(this.id + "-val").textContent = this.value;
+            try {
+                fetch("/rgb?color=" + this.id.replace("-hue", "") + "&val=" + this.value);
+            } catch (e) { }
         }
 
         function intervalSliderEvent() {
             updateSlider(this);
             document.getElementById(this.id + "-val").textContent = this.value + " ms";
-            fetch("/interval?val=" + this.value);
+            try {
+                fetch("/interval?val=" + this.value);
+            } catch (e) { }
         }
 
         function brightnessSliderEvent() {
             updateSlider(this);
             document.getElementById(this.id + "-val").textContent = this.value + "%";
-            fetch("/brightness?val=" + this.value);
+            try {
+                fetch("/brightness?val=" + this.value);
+            } catch (e) { }
         }
 
         r.addEventListener('input', rgbSliderEvent);
@@ -325,22 +387,59 @@
         interval.addEventListener('input', intervalSliderEvent);
         updateSlider(interval);
 
-        fetch("/interval")
-            .then(res => res.text())
-            .then(value => {
-                interval.value = value;
-                document.getElementById(interval.id + "-val").textContent = value + " ms";
-                updateSlider(interval);
-            });
+        try {
+            fetch("/interval")
+                .then(res => res.text())
+                .then(value => {
+                    interval.value = value;
+                    document.getElementById(interval.id + "-val").textContent = value + " ms";
+                    updateSlider(interval);
+                });
+        } catch (e) { }
 
-        fetch("/mode")
-            .then(res => res.text())
-            .then(value => {
-                mode = modes[buttons[value].id];
-                setActive(value);
-                currFunc.textContent = mode.toUpperCase();
-                mode != modes["rgb"] ? hueSlider.classList.add("hidden") : hueSlider.classList.remove("hidden");
-            });
+        try {
+            fetch("/brightness")
+                .then(res => res.text())
+                .then(value => {
+                    bright.value = value;
+                    document.getElementById(bright.id + "-val").textContent = value + "%";
+                    updateSlider(bright);
+                });
+        } catch (e) { }
+
+        try {
+            fetch("/mode")
+                .then(res => res.text())
+                .then(value => {
+                    mode = modes[buttons[value].id];
+                    setActive(value);
+                    checkMode();
+                });
+        } catch (e) { }
+
+        try {
+            fetch("/rgb?color=r")
+                .then(res => res.text())
+                .then(value => {
+                    r.value = value;
+                    document.getElementById(r.id + "-val").textContent = value;
+                    updateSlider(r);
+                });
+            fetch("/rgb?color=g")
+                .then(res => res.text())
+                .then(value => {
+                    g.value = value;
+                    document.getElementById(g.id + "-val").textContent = value;
+                    updateSlider(g);
+                });
+            fetch("/rgb?color=b")
+                .then(res => res.text())
+                .then(value => {
+                    b.value = value;
+                    document.getElementById(b.id + "-val").textContent = value;
+                    updateSlider(b);
+                });
+        } catch (e) { }
     </script>
 </body>
 
