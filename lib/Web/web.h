@@ -2,6 +2,6 @@
 
 #include <WebServer.h>
 
-void InitServer(const char *ssid, const char *password);
+void InitServer();
 
 extern WebServer server;

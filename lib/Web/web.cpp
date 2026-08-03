@@ -1,5 +1,5 @@
 #include "web.h"
-#include <WiFi.h>
+#include "storage.h"
 #include "rgb_controller.h"
 #include <string>
 
@@ -90,22 +90,26 @@ void handleBrightness() {
     server.send(200, "text/plain", buffer);
 }
 
-void InitServer(const char *ssid, const char *password) {
-    Serial.print("Connecting to WiFi ");
-    Serial.print(ssid);
-    WiFi.begin(ssid, password);
-    while(!WiFi.status == WL_CONNECTED) {
-        delay(500);
-        Serial.print(".");
+void handleWiFi() {
+    if(server.hasArg("ssid") && server.hasArg("passwd")) {
+        Storage::saveWiFiConfig(server.arg("ssid").c_str(), server.arg("passwd").c_str());
+        server.send(200);
+        ESP.restart();
+        return;
     }
-    Serial.println("");
-    Serial.println("Connected!");
 
+    Storage::clearWiFiConfig();
+    server.send(200);
+    ESP.restart();
+}
+
+void InitServer() {
     server.on("/", handleRoot);
     server.on("/interval", handleInterval);
     server.on("/mode", handleMode);
     server.on("/rgb", handleRGB);
     server.on("/brightness", handleBrightness);
+    server.on("/wifi", handleWiFi);
     
     server.begin();
     Serial.println("Server started!");
