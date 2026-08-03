@@ -46,11 +46,39 @@ namespace Storage {
         return data;
     }
 
+    bool RGBConfigAvailable() {
+        config.begin("config", true);
+
+        bool available = config.isKey("rgb");
+
+        config.end();
+
+        return available;
+    }
+
+    bool WiFiConfigAvailable() {
+        config.begin("config", true);
+
+        bool available = config.isKey("wifi");
+
+        config.end();
+
+        return available;
+    }
+
     void clearWiFiConfig() {
         config.begin("config", false);
 
         config.remove("wifi");
         
+        config.end();
+    }
+
+    void clearRGBConfig() {
+        config.begin("config", false);
+
+        config.remove("rgb");
+
         config.end();
     }
 };

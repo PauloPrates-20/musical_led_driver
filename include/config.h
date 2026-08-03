@@ -13,3 +13,23 @@
 
 // Detect pin
 #define DETECT_PIN 18
+
+// RGB Controller defs
+enum LedCycles {
+    RED,
+    GREEN,
+    BLUE,
+    CYCLES
+};
+
+enum ControllerModes {
+    MODE_IDLE,
+    MODE_RED,
+    MODE_GREEN,
+    MODE_BLUE,
+    MODE_WHITE,
+    MODE_RGB,
+    MODE_MUSIC,
+    MODE_OFF,
+    MODE_COUNT,
+};

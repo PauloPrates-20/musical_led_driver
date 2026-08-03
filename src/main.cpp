@@ -8,6 +8,7 @@ RGBController rgb(R_GATE, G_GATE, B_GATE);
 
 void setup() {
     Serial.begin(115200);
+    rgb.begin();
     pinMode(DETECT_PIN, INPUT_PULLUP);
     digitalWrite(DETECT_PIN, HIGH);
     WiFiManager::start();

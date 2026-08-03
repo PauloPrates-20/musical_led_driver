@@ -2,25 +2,7 @@
 
 #include <stdint.h>
 #include "led.h"
-
-enum LedCycles {
-    RED,
-    GREEN,
-    BLUE,
-    CYCLES
-};
-
-enum ControllerModes {
-    MODE_IDLE,
-    MODE_RED,
-    MODE_GREEN,
-    MODE_BLUE,
-    MODE_WHITE,
-    MODE_RGB,
-    MODE_MUSIC,
-    MODE_OFF,
-    MODE_COUNT,
-};
+#include "../../include/config.h"
 
 struct HueValues {
     uint8_t r;
@@ -31,6 +13,7 @@ struct HueValues {
 class RGBController {
 public:
     RGBController(uint8_t r_pin, uint8_t g_pin, uint8_t b_pin);
+    void begin();
     void idle();
     void on();
     void off();

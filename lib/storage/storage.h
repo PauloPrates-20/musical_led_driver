@@ -1,7 +1,7 @@
 #pragma once
 
 #include <stdint.h>
-#include "rgb_controller.h"
+#include "../../include/config.h"
 
 struct WiFiConfig {
     char ssid[64];
@@ -12,7 +12,7 @@ struct RGBConfig {
     uint8_t r;
     uint8_t g;
     uint8_t b;
-    uint8_t brightness;
+    float brightness;
     uint8_t interval;
     ControllerModes mode;
 };
@@ -22,5 +22,8 @@ namespace Storage {
     WiFiConfig getWiFiConfig();
     void saveRGBConfig(RGBConfig rgb);
     RGBConfig getRGBConfig();
+    bool RGBConfigAvailable();
+    bool WiFiConfigAvailable();
     void clearWiFiConfig();
+    void clearRGBConfig();
 };

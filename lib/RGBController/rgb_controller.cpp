@@ -1,5 +1,6 @@
 #include <Arduino.h>
 #include "rgb_controller.h"
+#include "storage.h"
 
 using LEDFunc = void (RGBController::*)();
 
@@ -17,6 +18,24 @@ LEDFunc functions[ControllerModes::MODE_COUNT] = {
 RGBController::RGBController(uint8_t r, uint8_t g, uint8_t b) :
     _r(r), _g(g), _b(b), _cycle(RED), _mode(MODE_IDLE), _interval(10), _bright(1.0f),
     _hue(HueValues{.r = 255, .g = 255, .b = 255}) {}
+
+void RGBController::begin() {
+    if(Storage::RGBConfigAvailable()) {
+        Serial.println("RGB config available.");
+        RGBConfig config = Storage::getRGBConfig();
+        
+        _hue.r = config.r;
+        _hue.g = config.g;
+        _hue.b = config.b;
+        _bright = config.brightness;
+        _interval = config.interval;
+        _mode = config.mode;
+
+        return;
+    }
+
+    Serial.println("RGB config unavailable.");
+}
 
 void RGBController::idle() {
     uint8_t var = 5;
