@@ -5552,7 +5552,7 @@
 				(justify right)
 			)
 		)
-		(pin "PWM" input
+		(pin "GATE" input
 			(at 209.55 53.34 180)
 			(uuid "0a0b1ec5-b831-4597-adfe-7fc970ea0c7e")
 			(effects
