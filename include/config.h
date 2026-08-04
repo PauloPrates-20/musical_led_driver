@@ -24,11 +24,12 @@ enum LedCycles {
 
 enum ControllerModes {
     MODE_IDLE,
+    MODE_RGB,
+    MODE_HUE,
     MODE_RED,
     MODE_GREEN,
     MODE_BLUE,
     MODE_WHITE,
-    MODE_RGB,
     MODE_MUSIC,
     MODE_OFF,
     MODE_COUNT,

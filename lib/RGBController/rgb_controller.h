@@ -20,6 +20,7 @@ public:
     void red();
     void green();
     void blue();
+    void rgb();
     void write();
     void setMode(ControllerModes mode);
     void setInterval(uint8_t interval_ms);

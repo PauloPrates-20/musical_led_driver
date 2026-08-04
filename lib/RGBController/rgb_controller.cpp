@@ -6,11 +6,12 @@ using LEDFunc = void (RGBController::*)();
 
 LEDFunc functions[ControllerModes::MODE_COUNT] = {
     &RGBController::idle,
+    &RGBController::rgb,
+    &RGBController::write,
     &RGBController::red,
     &RGBController::green,
     &RGBController::blue,
     &RGBController::on,
-    &RGBController::write,
     &RGBController::idle,
     &RGBController::off,
 };
@@ -38,6 +39,52 @@ void RGBController::begin() {
 }
 
 void RGBController::idle() {
+    uint8_t var = 5;
+
+    switch(_cycle) {
+        case RED:
+            if(_r.get_state() == OFF || _r.get_state() == INCREASING) {
+                _r.increase(var, _bright);
+            } else if(_r.get_state() == ON || _r.get_state() == DECREASING) {
+                if(_g.get_state() != ON) {
+                    _g.increase();
+                } else {
+                    _r.decrease(var, _bright);
+                }
+            }
+
+            if(_r.get_state() == OFF) _cycle = GREEN;
+            break;
+        case GREEN:
+            if(_g.get_state() == OFF || _g.get_state() == INCREASING) {
+                _g.increase(var, _bright);
+            } else if(_g.get_state() == ON || _g.get_state() == DECREASING) {
+                if(_b.get_state() != ON) {
+                    _b.increase();
+                } else {
+                    _g.decrease(var, _bright);
+                }
+            }
+
+            if(_g.get_state() == OFF) _cycle = BLUE;
+            break;
+        case BLUE:
+            if(_b.get_state() == OFF || _b.get_state() == INCREASING) {
+                _b.increase(var, _bright);
+            } else if(_b.get_state() == ON || _b.get_state() == DECREASING) {
+                if(_r.get_state() != ON) {
+                    _r.increase();
+                } else {
+                    _b.decrease(var, _bright);
+                }
+            }
+
+            if(_b.get_state() == OFF) _cycle = RED;
+            break;
+    }
+}
+
+void RGBController::rgb() {
     uint8_t var = 5;
 
     switch(_cycle) {

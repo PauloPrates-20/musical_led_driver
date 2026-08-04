@@ -31,6 +31,12 @@ const modes = {
     },
     rgb: {
         text: "rgb",
+        interval: true,
+        bright: true,
+        hue: false,
+    },
+    hue: {
+        text: "hue",
         interval: false,
         bright: true,
         hue: true,

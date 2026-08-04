@@ -12,11 +12,12 @@
         <h3>MODES</h3>
         <div class="button-container">
             <button id="default" class="func-button button-active">DEFAULT</button>
+            <button id="rgb" class="func-button">RGB</button>
+            <button id="hue" class="func-button">HUE</button>
             <button id="red" class="func-button">RED</button>
             <button id="green" class="func-button">GREEN</button>
             <button id="blue" class="func-button">BLUE</button>
             <button id="white" class="func-button">WHITE</button>
-            <button id="rgb" class="func-button">RGB</button>
             <button id="music" class="func-button">MUSIC</button>
             <button id="off" class="func-button">OFF</button>
         </div>
@@ -279,6 +280,12 @@
             },
             rgb: {
                 text: "rgb",
+                interval: true,
+                bright: true,
+                hue: false,
+            },
+            hue: {
+                text: "hue",
                 interval: false,
                 bright: true,
                 hue: true,
