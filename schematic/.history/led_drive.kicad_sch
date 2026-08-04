@@ -1018,7 +1018,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34fcbb92-1ce0-4b43-8431-96a63982729a")
-		(property "Reference" "Q1"
+		(property "Reference" "Q501"
 			(at 152.4 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1219,15 +1219,15 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/4cc0157e-c691-4c7d-a915-f8d0ab2f3e20"
-					(reference "Q2")
+					(reference "Q601")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/782912b1-b103-4d27-ad15-69b87fe58890"
-					(reference "Q1")
+					(reference "Q501")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/ecb561bc-e577-4f76-8a4a-451e02f3322f"
-					(reference "Q3")
+					(reference "Q701")
 					(unit 1)
 				)
 			)
@@ -1245,7 +1245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "420e2a0f-cb97-4d75-91de-eccf7e3fee0f")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR0501"
 			(at 148.59 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -1305,15 +1305,15 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/4cc0157e-c691-4c7d-a915-f8d0ab2f3e20"
-					(reference "#PWR081")
+					(reference "#PWR0601")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/782912b1-b103-4d27-ad15-69b87fe58890"
-					(reference "#PWR08")
+					(reference "#PWR0501")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/ecb561bc-e577-4f76-8a4a-451e02f3322f"
-					(reference "#PWR085")
+					(reference "#PWR0701")
 					(unit 1)
 				)
 			)
@@ -1331,7 +1331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6dc9587-fcb0-45f3-a395-a7a7d2f70276")
-		(property "Reference" "R2"
+		(property "Reference" "R501"
 			(at 151.13 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1395,15 +1395,15 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/4cc0157e-c691-4c7d-a915-f8d0ab2f3e20"
-					(reference "R3")
+					(reference "R601")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/782912b1-b103-4d27-ad15-69b87fe58890"
-					(reference "R2")
+					(reference "R501")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/ecb561bc-e577-4f76-8a4a-451e02f3322f"
-					(reference "R4")
+					(reference "R701")
 					(unit 1)
 				)
 			)
@@ -1421,7 +1421,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfa8808d-7c81-4906-9e30-dd650d43651a")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0502"
 			(at 148.59 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -1481,15 +1481,15 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/4cc0157e-c691-4c7d-a915-f8d0ab2f3e20"
-					(reference "#PWR082")
+					(reference "#PWR0602")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/782912b1-b103-4d27-ad15-69b87fe58890"
-					(reference "#PWR010")
+					(reference "#PWR0502")
 					(unit 1)
 				)
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/ecb561bc-e577-4f76-8a4a-451e02f3322f"
-					(reference "#PWR086")
+					(reference "#PWR0702")
 					(unit 1)
 				)
 			)
