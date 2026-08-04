@@ -47,7 +47,7 @@ void RGBController::idle() {
                 _r.increase(var, _bright);
             } else if(_r.get_state() == ON || _r.get_state() == DECREASING) {
                 if(_g.get_state() != ON) {
-                    _g.increase();
+                    _g.increase(var, _bright);
                 } else {
                     _r.decrease(var, _bright);
                 }
@@ -60,7 +60,7 @@ void RGBController::idle() {
                 _g.increase(var, _bright);
             } else if(_g.get_state() == ON || _g.get_state() == DECREASING) {
                 if(_b.get_state() != ON) {
-                    _b.increase();
+                    _b.increase(var, _bright);
                 } else {
                     _g.decrease(var, _bright);
                 }
@@ -73,7 +73,7 @@ void RGBController::idle() {
                 _b.increase(var, _bright);
             } else if(_b.get_state() == ON || _b.get_state() == DECREASING) {
                 if(_r.get_state() != ON) {
-                    _r.increase();
+                    _r.increase(var, _bright);
                 } else {
                     _b.decrease(var, _bright);
                 }
