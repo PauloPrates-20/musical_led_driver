@@ -142,7 +142,7 @@
         "max_error": 0.005,
         "min_clearance": 0.0,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 1.5,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -535,7 +535,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 1,
-      "sort_order": 1
+      "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -649,7 +649,7 @@
         "uuid": "a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b"
       }
     ],
-    "used_designators": "U3,U5-6,U101-102,U201-202,U301,U401,C2-25,C101,C201-208,C301-308,C401-408,J101-104,R1,R5-31,R201-209,R301-309,R401-410,R501,R601,R701,#PWR6,#PWR13-20,#PWR32-35,#PWR101-110,#PWR201-205,#PWR301-305,#PWR401-405,#PWR501-502,#PWR601-602,#PWR701-702,RV1-3,RV201,RV301,RV401,Q501,Q601,Q701",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
