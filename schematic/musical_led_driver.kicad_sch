@@ -4360,7 +4360,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HF_Horizontal"
+		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HM-1-AU_Horizontal"
 			(at 71.12 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4455,7 +4455,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HF_Horizontal"
+		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HM-1-AU_Horizontal"
 			(at 72.39 58.42 0)
 			(hide yes)
 			(show_name no)
