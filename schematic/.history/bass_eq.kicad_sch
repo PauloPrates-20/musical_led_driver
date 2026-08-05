@@ -432,183 +432,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized"
-				(at 0.635 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_0_1"
-				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 2.286) (xy -0.762 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.794) (xy -1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 2.286 -0.508)
-					(end -2.286 -1.016)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "C_Polarized_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1224,18 +1047,6 @@
 		(uuid "19d17b92-c0e8-42d9-bd08-70fde8e6734b")
 	)
 	(junction
-		(at 85.09 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "19e49e91-ba28-43df-8161-0ebe4e984619")
-	)
-	(junction
-		(at 189.23 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33ecdd20-2fcb-4545-824a-094e121bc039")
-	)
-	(junction
 		(at 187.96 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1248,12 +1059,6 @@
 		(uuid "3766d325-12a9-40e9-97da-6c87df8bd97f")
 	)
 	(junction
-		(at 200.66 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b82b3b2-25e4-4cfe-8e31-b894ec385d91")
-	)
-	(junction
 		(at 119.38 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1264,6 +1069,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "820c1ae5-3a4d-4050-98fb-e2ed1ab38f26")
+	)
+	(junction
+		(at 129.54 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b023622-a8c7-4248-b617-327717ef5c54")
 	)
 	(junction
 		(at 158.75 124.46)
@@ -1309,7 +1120,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 63.5) (xy 85.09 83.82)
+			(xy 85.09 57.15) (xy 85.09 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1339,26 +1150,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 52.07) (xy 189.23 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1065b0c7-0401-4a15-8da8-3520bff22e60")
-	)
-	(wire
-		(pts
-			(xy 186.69 63.5) (xy 189.23 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12fd1fb3-b4d4-4bbc-bec0-f8d5323732a1")
-	)
-	(wire
-		(pts
 			(xy 158.75 102.87) (xy 161.29 102.87)
 		)
 		(stroke
@@ -1366,6 +1157,16 @@
 			(type default)
 		)
 		(uuid "139b24ef-c721-428d-a055-656a874f91d5")
+	)
+	(wire
+		(pts
+			(xy 189.23 97.79) (xy 207.01 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14a2993c-58a1-4657-bc99-3ad0dc8d4548")
 	)
 	(wire
 		(pts
@@ -1399,16 +1200,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 52.07) (xy 189.23 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "37590603-650f-4fb5-aa0a-f536e4339286")
-	)
-	(wire
-		(pts
 			(xy 105.41 83.82) (xy 105.41 100.33)
 		)
 		(stroke
@@ -1436,16 +1227,6 @@
 			(type default)
 		)
 		(uuid "3c61a543-129a-46c6-988b-5257d35c5bc5")
-	)
-	(wire
-		(pts
-			(xy 189.23 63.5) (xy 190.5 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44877ee9-44bb-4899-bd85-304542f54580")
 	)
 	(wire
 		(pts
@@ -1489,16 +1270,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 57.15) (xy 85.09 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "640887e1-a6dd-4bcd-b841-030e6299392d")
-	)
-	(wire
-		(pts
 			(xy 87.63 124.46) (xy 91.44 124.46)
 		)
 		(stroke
@@ -1519,16 +1290,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 63.5) (xy 200.66 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70257de4-c9e4-4868-b496-011361a943dd")
-	)
-	(wire
-		(pts
 			(xy 114.3 135.89) (xy 114.3 138.43)
 		)
 		(stroke
@@ -1539,13 +1300,13 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 97.79) (xy 189.23 63.5)
+			(xy 129.54 88.9) (xy 189.23 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "721d447f-c813-473b-9d6f-c63d89ab4b33")
+		(uuid "711e7219-0e98-49ab-83ba-af3f8701479f")
 	)
 	(wire
 		(pts
@@ -1559,7 +1320,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 100.33) (xy 139.7 100.33)
+			(xy 105.41 100.33) (xy 129.54 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1659,6 +1420,16 @@
 	)
 	(wire
 		(pts
+			(xy 189.23 88.9) (xy 189.23 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0ba31c-3846-4dd5-974f-b00822f13663")
+	)
+	(wire
+		(pts
 			(xy 134.62 124.46) (xy 130.81 124.46)
 		)
 		(stroke
@@ -1666,16 +1437,6 @@
 			(type default)
 		)
 		(uuid "a1f3ee3b-7f25-4fcc-995b-322e90b07b1b")
-	)
-	(wire
-		(pts
-			(xy 200.66 63.5) (xy 200.66 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a20b4a88-5913-4b97-9d71-371544e2a711")
 	)
 	(wire
 		(pts
@@ -1689,16 +1450,6 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 52.07) (xy 200.66 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a79bc13a-1436-408f-8c2f-5d607d3f6b3b")
-	)
-	(wire
-		(pts
 			(xy 158.75 124.46) (xy 158.75 135.89)
 		)
 		(stroke
@@ -1706,16 +1457,6 @@
 			(type default)
 		)
 		(uuid "a95f6e94-1e09-4b81-8b5d-b5de5357bcf5")
-	)
-	(wire
-		(pts
-			(xy 85.09 63.5) (xy 179.07 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "adde58b0-4a19-4be9-8c99-d93c269c1444")
 	)
 	(wire
 		(pts
@@ -1769,16 +1510,6 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 97.79) (xy 189.23 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c019b0c2-f90b-4b3f-8b33-8b3c0793decd")
-	)
-	(wire
-		(pts
 			(xy 99.06 124.46) (xy 104.14 124.46)
 		)
 		(stroke
@@ -1819,16 +1550,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 52.07) (xy 200.66 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d419918e-7fe7-4760-9055-a90abe013386")
-	)
-	(wire
-		(pts
 			(xy 104.14 83.82) (xy 105.41 83.82)
 		)
 		(stroke
@@ -1846,6 +1567,16 @@
 			(type default)
 		)
 		(uuid "dca1d5b4-2d07-46d6-a588-32b3b353f9f1")
+	)
+	(wire
+		(pts
+			(xy 129.54 100.33) (xy 139.7 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de3fc2c7-ca4e-4225-ae43-7081b41cff09")
 	)
 	(wire
 		(pts
@@ -1896,6 +1627,16 @@
 			(type default)
 		)
 		(uuid "eec6ddbe-4ec3-4466-8175-f28922b0f46d")
+	)
+	(wire
+		(pts
+			(xy 129.54 100.33) (xy 129.54 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5f90350-5eac-40dd-8389-691e24360cb6")
 	)
 	(wire
 		(pts
@@ -2049,7 +1790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c17edec-377f-4b1a-a677-d4abb510da54")
-		(property "Reference" "R206"
+		(property "Reference" "R207"
 			(at 201.93 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2111,15 +1852,15 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R206")
+					(reference "R207")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 194.31 52.07 90)
+		(lib_id "Device:C")
+		(at 111.76 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2128,9 +1869,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "13574428-22e5-4ebe-8a38-d44f1df78641")
-		(property "Reference" "C201"
-			(at 193.421 44.45 90)
+		(uuid "1b69e4b8-1c6d-4396-bcc2-9cd91e7f13c3")
+		(property "Reference" "C202"
+			(at 111.76 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2139,8 +1880,8 @@
 				)
 			)
 		)
-		(property "Value" "1000u"
-			(at 193.421 46.99 90)
+		(property "Value" "100n"
+			(at 111.76 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2149,8 +1890,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
-			(at 198.12 51.1048 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 115.57 72.6948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2161,7 +1902,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 52.07 0)
+			(at 111.76 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2171,8 +1912,8 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 194.31 52.07 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 111.76 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2183,15 +1924,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "d41f8808-a4bf-4fe8-bb3f-1c1529d466db")
+			(uuid "42ae6c71-364c-436b-a7c5-184b383179af")
 		)
 		(pin "2"
-			(uuid "6efc6ded-8335-407e-9fe8-1e01d8dda34e")
+			(uuid "d1b8aac1-1007-464a-8d02-a550d1047754")
 		)
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C201")
+					(reference "C202")
 					(unit 1)
 				)
 			)
@@ -2209,7 +1950,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f98b86c-e339-4ddb-b46d-a5d2aca1058a")
-		(property "Reference" "C205"
+		(property "Reference" "C201"
 			(at 95.25 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2271,7 +2012,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C205")
+					(reference "C201")
 					(unit 1)
 				)
 			)
@@ -2289,7 +2030,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "21eb3def-8d29-4d5d-9904-7127bbd77abd")
-		(property "Reference" "C203"
+		(property "Reference" "C207"
 			(at 229.87 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2351,7 +2092,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C203")
+					(reference "C207")
 					(unit 1)
 				)
 			)
@@ -2369,7 +2110,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33472e64-0201-4309-95cf-abb8fc2e2606")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0204"
 			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2429,7 +2170,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR0203")
+					(reference "#PWR0204")
 					(unit 1)
 				)
 			)
@@ -2547,7 +2288,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "444e89a1-bef3-493b-9435-007f79650962")
-		(property "Reference" "R205"
+		(property "Reference" "R206"
 			(at 179.07 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2609,7 +2350,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R205")
+					(reference "R206")
 					(unit 1)
 				)
 			)
@@ -2705,7 +2446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6166e6e3-af6f-4ddb-82ac-b6262fd56a52")
-		(property "Reference" "C208"
+		(property "Reference" "C204"
 			(at 127 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2767,7 +2508,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C208")
+					(reference "C204")
 					(unit 1)
 				)
 			)
@@ -2901,7 +2642,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6411d8ec-19af-47f3-9283-fb69a04f9116")
-		(property "Reference" "R209"
+		(property "Reference" "R204"
 			(at 116.84 130.8099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2965,7 +2706,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R209")
+					(reference "R204")
 					(unit 1)
 				)
 			)
@@ -2983,7 +2724,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "739b4bac-d78b-40c8-812c-f9c41e384deb")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0202"
 			(at 85.09 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3043,7 +2784,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR0204")
+					(reference "#PWR0202")
 					(unit 1)
 				)
 			)
@@ -3061,7 +2802,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "745d38df-c786-4573-bbf6-22c90b195223")
-		(property "Reference" "R203"
+		(property "Reference" "R201"
 			(at 100.33 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3123,7 +2864,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R203")
+					(reference "R201")
 					(unit 1)
 				)
 			)
@@ -3239,7 +2980,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "836ffe8f-1f13-4d63-8574-a607d7ac4529")
-		(property "Reference" "C206"
+		(property "Reference" "C203"
 			(at 127 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3301,7 +3042,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C206")
+					(reference "C203")
 					(unit 1)
 				)
 			)
@@ -3319,7 +3060,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88921914-e8a6-4c73-ad90-c1a81a6d0c9b")
-		(property "Reference" "R207"
+		(property "Reference" "R202"
 			(at 107.95 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3381,7 +3122,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R207")
+					(reference "R202")
 					(unit 1)
 				)
 			)
@@ -3399,7 +3140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "928a4dcf-56c0-4bea-87be-10bff986b3d7")
-		(property "Reference" "R204"
+		(property "Reference" "R203"
 			(at 111.76 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3461,85 +3202,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 200.66 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b1b30abf-1c57-4abe-a2a8-188184b525ec")
-		(property "Reference" "#PWR0202"
-			(at 200.66 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 200.66 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 200.66 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 200.66 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22d51f48-6b45-4c61-b911-857f6feebe77")
-		)
-		(instances
-			(project "musical_led_driver"
-				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR0202")
+					(reference "R203")
 					(unit 1)
 				)
 			)
@@ -3557,7 +3220,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdb37418-d6f7-4f00-b4f8-b36a685346b5")
-		(property "Reference" "R208"
+		(property "Reference" "R205"
 			(at 140.97 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3619,87 +3282,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R208")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 194.31 63.5 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c60846e5-59d4-4d30-9afa-8601834a35a7")
-		(property "Reference" "R202"
-			(at 194.31 57.15 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 194.31 59.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 194.31 61.722 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 194.31 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 194.31 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9caa6356-a1ba-48b4-907f-878e3be81399")
-		)
-		(pin "1"
-			(uuid "6c013867-09c1-4553-973d-027b9c1ebdec")
-		)
-		(instances
-			(project "musical_led_driver"
-				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R202")
+					(reference "R205")
 					(unit 1)
 				)
 			)
@@ -3717,7 +3300,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca070ce2-0844-4a98-be89-2254169f5902")
-		(property "Reference" "C207"
+		(property "Reference" "C206"
 			(at 201.93 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3779,7 +3362,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C207")
+					(reference "C206")
 					(unit 1)
 				)
 			)
@@ -3797,7 +3380,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d30aba5c-58c3-41ef-addc-322784eb84ec")
-		(property "Reference" "C204"
+		(property "Reference" "C205"
 			(at 165.1 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3859,87 +3442,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C204")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 182.88 63.5 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f81dab0c-41b2-4189-bece-ff1c0f67017f")
-		(property "Reference" "R201"
-			(at 182.88 57.15 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 182.88 59.69 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 182.88 61.722 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 182.88 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ca786784-c341-486b-bc59-a41cae257867")
-		)
-		(pin "1"
-			(uuid "430bad4a-425e-4318-9b05-a28c0f09eb7f")
-		)
-		(instances
-			(project "musical_led_driver"
-				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "R201")
+					(reference "C205")
 					(unit 1)
 				)
 			)
@@ -3957,7 +3460,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8b27300-118a-45a7-9c8c-b83584fe9c21")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0203"
 			(at 114.3 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -4017,87 +3520,7 @@
 		(instances
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "#PWR0205")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 111.76 73.66 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fe54ee10-f7fd-4c13-b254-7d0bad95538d")
-		(property "Reference" "C202"
-			(at 110.871 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1000u"
-			(at 110.871 68.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
-			(at 115.57 72.6948 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 111.76 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7df51ad0-33ea-46e1-8adc-e01889269a98")
-		)
-		(pin "2"
-			(uuid "8b0d4e77-1aa6-40b5-8879-1a0e68719217")
-		)
-		(instances
-			(project "musical_led_driver"
-				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
-					(reference "C202")
+					(reference "#PWR0203")
 					(unit 1)
 				)
 			)
