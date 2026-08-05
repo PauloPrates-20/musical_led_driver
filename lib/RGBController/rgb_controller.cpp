@@ -2,6 +2,8 @@
 #include "rgb_controller.h"
 #include "storage.h"
 
+#define MIN_INTERVAL 10
+
 using LEDFunc = void (RGBController::*)();
 
 LEDFunc functions[ControllerModes::MODE_COUNT] = {
@@ -40,6 +42,7 @@ void RGBController::begin() {
 
 void RGBController::idle() {
     uint8_t var = 5;
+    if(_interval < MIN_INTERVAL) _interval = MIN_INTERVAL;
 
     switch(_cycle) {
         case RED:
@@ -86,6 +89,7 @@ void RGBController::idle() {
 
 void RGBController::rgb() {
     uint8_t var = 5;
+    if(_interval < MIN_INTERVAL) _interval = MIN_INTERVAL;
 
     switch(_cycle) {
         case RED:

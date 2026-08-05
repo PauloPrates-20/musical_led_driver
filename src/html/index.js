@@ -1,55 +1,48 @@
 const modes = {
     default: {
         text: "default",
-        interval: true,
+        minInterval: 10,
         bright: true,
         hue: false,
     },
     red: {
         text: "red",
-        interval: false,
         bright: true,
         hue: false,
     },
     green: {
         text: "green",
-        interval: false,
         bright: true,
         hue: false,
     },
     blue: {
         text: "blue",
-        interval: false,
         bright: true,
         hue: false,
     },
     white: {
         text: "white",
-        interval: false,
         bright: true,
         hue: false,
     },
     rgb: {
         text: "rgb",
-        interval: true,
+        minInterval: 10,
         bright: true,
         hue: false,
     },
     hue: {
         text: "hue",
-        interval: false,
         bright: true,
         hue: true,
     },
     music: {
         text: "music",
-        interval: false,
         bright: true,
         hue: false,
     },
     off: {
         text: "off",
-        interval: false,
         bright: false,
         hue: false,
         off: true,
@@ -79,8 +72,10 @@ function checkMode() {
     currFunc.textContent = mode.text.toUpperCase();
     !mode.off? controlDiv.classList.remove("hidden") : controlDiv.classList.add("hidden");
     mode.bright? brightSlider.classList.remove("hidden") : brightSlider.classList.add("hidden");
-    mode.interval? intervalSlider.classList.remove("hidden") : intervalSlider.classList.add("hidden");
     mode.hue? hueSlider.classList.remove("hidden") : hueSlider.classList.add("hidden");
+    interval.min = mode.minInterval ?? 0;
+    interval.value = Math.max(interval.value, (mode.minInterval ?? 0));
+    updateSlider(interval);
 }
 
 for (let i = 0; i < buttons.length; i++) {
@@ -96,6 +91,7 @@ for (let i = 0; i < buttons.length; i++) {
 }
 
 function updateSlider(slider) {
+    document.getElementById(slider.id + "-val").textContent = slider.value + " ms";
     const percent = (slider.value - slider.min) / (slider.max - slider.min) * 100;
 
     slider.style.background = `
@@ -120,7 +116,6 @@ function rgbSliderEvent() {
 
 function intervalSliderEvent() {
     updateSlider(this);
-    document.getElementById(this.id + "-val").textContent = this.value + " ms";
     try {
         fetch("/interval?val=" + this.value);
     } catch (e) { }
