@@ -91,7 +91,6 @@ for (let i = 0; i < buttons.length; i++) {
 }
 
 function updateSlider(slider) {
-    document.getElementById(slider.id + "-val").textContent = slider.value + " ms";
     const percent = (slider.value - slider.min) / (slider.max - slider.min) * 100;
 
     slider.style.background = `
@@ -116,6 +115,7 @@ function rgbSliderEvent() {
 
 function intervalSliderEvent() {
     updateSlider(this);
+    document.getElementById(this.id + "-val").textContent = this.value + " ms";
     try {
         fetch("/interval?val=" + this.value);
     } catch (e) { }
