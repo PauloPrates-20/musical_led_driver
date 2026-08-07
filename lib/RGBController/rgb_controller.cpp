@@ -4,6 +4,7 @@
 
 #define MIN_INTERVAL (uint8_t)10
 #define MAX_INTERVAL (uint8_t)250
+#define TIME_MOD_INC (1.0f/51)
 
 using LEDFunc = void (RGBController::*)();
 
@@ -246,15 +247,39 @@ uint8_t RGBController::getBlueHue() {
     return _hue.b;
 }
 
+enum ModDirs {
+    DIR_UP,
+    DIR_DOWN,
+};
+
 void RGBController::write() {
-    _r.write((uint8_t)(_hue.r*_bright));
-    _g.write((uint8_t)(_hue.g*_bright));
-    _b.write((uint8_t)(_hue.b*_bright));
+    static float time_mod = 1.0f;
+    static ModDirs mod_dir = DIR_DOWN;
+
+    if(_interval == 0) {
+        time_mod = 1.0f;
+    } else {
+        if(mod_dir == DIR_UP) {
+            time_mod = min(1.0f, time_mod + TIME_MOD_INC);
+        } else if(mod_dir == DIR_DOWN) {
+            time_mod = max(0.0f, time_mod - TIME_MOD_INC);
+        }
+
+        if(time_mod == 1.0f) {
+            mod_dir = DIR_DOWN;
+        } else if(time_mod == 0.0f) {
+            mod_dir = DIR_UP;
+        }
+    }
+
+    _r.write((uint8_t)(_hue.r*_bright*time_mod));
+    _g.write((uint8_t)(_hue.g*_bright*time_mod));
+    _b.write((uint8_t)(_hue.b*_bright*time_mod));
 }
 
 void RGBController::loop() {
     static uint64_t last = 0;
-    if(_mode == MODE_IDLE || _mode == MODE_RGB) {
+    if(_mode == MODE_IDLE || _mode == MODE_RGB || _mode == MODE_MUSIC) {
         _interval = max(MIN_INTERVAL, _interval);
     }
 

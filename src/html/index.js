@@ -75,6 +75,7 @@ function checkMode() {
     mode.hue? hueSlider.classList.remove("hidden") : hueSlider.classList.add("hidden");
     interval.min = mode.minInterval ?? 0;
     interval.value = Math.max(interval.value, (mode.minInterval ?? 0));
+    document.getElementById(interval.id + "-val").textContent = interval.value + " ms";
     updateSlider(interval);
 }
 
