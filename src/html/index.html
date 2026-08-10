@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RGBass</title>
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js" defer></script>
 </head>
 
 <body>
@@ -66,9 +68,12 @@
     </main>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             display: flex;
-            box-sizing: border-box;
             width: 100%;
             background-color: var(--bg);
             margin: 0;
@@ -244,9 +249,54 @@
         .hidden {
             display: none;
         }
+
+        @media screen and (max-width: 719px) {
+            body {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            #func-panel {
+                width: calc(100% - 1px);
+                min-height: fit-content;
+                height: fit-content;
+                padding: 15px;
+                padding-top: 0;
+                border: none;
+                border-bottom: solid 1px var(--cyan);
+                box-shadow: var(--glow);
+            }
+
+            .button-container {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: flex-start;
+                width: 100%;
+                overflow-x: scroll;
+                overflow-y: hidden;
+                scrollbar-width: none;
+            }
+
+            .func-button {
+                min-width: fit-content;
+                width: 100%;
+            }
+
+            #info {
+                width: 100%;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            .slider {
+                width: 200px;
+            }
+        }
     </style>
 
     <script>
+        const dev = false;
+
         const modes = {
             default: {
                 text: "default",
@@ -334,9 +384,12 @@
                 setActive(i);
                 mode = modes[this.id];
                 checkMode();
-                try {
-                    fetch("/mode?val=" + i);
-                } catch (e) { }
+
+                if (!dev) {
+                    try {
+                        fetch("/mode?val=" + i);
+                    } catch (e) { }
+                }
             });
         }
 
@@ -358,25 +411,34 @@
         function rgbSliderEvent() {
             updateSlider(this);
             document.getElementById(this.id + "-val").textContent = this.value;
-            try {
-                fetch("/rgb?color=" + this.id.replace("-hue", "") + "&val=" + this.value);
-            } catch (e) { }
+
+            if (!dev) {
+                try {
+                    fetch("/rgb?color=" + this.id.replace("-hue", "") + "&val=" + this.value);
+                } catch (e) { }
+            }
         }
 
         function intervalSliderEvent() {
             updateSlider(this);
             document.getElementById(this.id + "-val").textContent = this.value + " ms";
-            try {
-                fetch("/interval?val=" + this.value);
-            } catch (e) { }
+
+            if (!dev) {
+                try {
+                    fetch("/interval?val=" + this.value);
+                } catch (e) { }
+            }
         }
 
         function brightnessSliderEvent() {
             updateSlider(this);
             document.getElementById(this.id + "-val").textContent = this.value + "%";
-            try {
-                fetch("/brightness?val=" + this.value);
-            } catch (e) { }
+
+            if (!dev) {
+                try {
+                    fetch("/brightness?val=" + this.value);
+                } catch (e) { }
+            }
         }
 
         r.addEventListener('input', rgbSliderEvent);
@@ -390,59 +452,61 @@
         interval.addEventListener('input', intervalSliderEvent);
         updateSlider(interval);
 
-        try {
-            fetch("/interval")
-                .then(res => res.text())
-                .then(value => {
-                    interval.value = value;
-                    document.getElementById(interval.id + "-val").textContent = value + " ms";
-                    updateSlider(interval);
-                });
-        } catch (e) { }
+        if (!dev) {
+            try {
+                fetch("/interval")
+                    .then(res => res.text())
+                    .then(value => {
+                        interval.value = value;
+                        document.getElementById(interval.id + "-val").textContent = value + " ms";
+                        updateSlider(interval);
+                    });
+            } catch (e) { }
 
-        try {
-            fetch("/brightness")
-                .then(res => res.text())
-                .then(value => {
-                    bright.value = value;
-                    document.getElementById(bright.id + "-val").textContent = value + "%";
-                    updateSlider(bright);
-                });
-        } catch (e) { }
+            try {
+                fetch("/brightness")
+                    .then(res => res.text())
+                    .then(value => {
+                        bright.value = value;
+                        document.getElementById(bright.id + "-val").textContent = value + "%";
+                        updateSlider(bright);
+                    });
+            } catch (e) { }
 
-        try {
-            fetch("/mode")
-                .then(res => res.text())
-                .then(value => {
-                    mode = modes[buttons[value].id];
-                    setActive(value);
-                    checkMode();
-                });
-        } catch (e) { }
+            try {
+                fetch("/mode")
+                    .then(res => res.text())
+                    .then(value => {
+                        mode = modes[buttons[value].id];
+                        setActive(value);
+                        checkMode();
+                    });
+            } catch (e) { }
 
-        try {
-            fetch("/rgb?color=r")
-                .then(res => res.text())
-                .then(value => {
-                    r.value = value;
-                    document.getElementById(r.id + "-val").textContent = value;
-                    updateSlider(r);
-                });
-            fetch("/rgb?color=g")
-                .then(res => res.text())
-                .then(value => {
-                    g.value = value;
-                    document.getElementById(g.id + "-val").textContent = value;
-                    updateSlider(g);
-                });
-            fetch("/rgb?color=b")
-                .then(res => res.text())
-                .then(value => {
-                    b.value = value;
-                    document.getElementById(b.id + "-val").textContent = value;
-                    updateSlider(b);
-                });
-        } catch (e) { }
+            try {
+                fetch("/rgb?color=r")
+                    .then(res => res.text())
+                    .then(value => {
+                        r.value = value;
+                        document.getElementById(r.id + "-val").textContent = value;
+                        updateSlider(r);
+                    });
+                fetch("/rgb?color=g")
+                    .then(res => res.text())
+                    .then(value => {
+                        g.value = value;
+                        document.getElementById(g.id + "-val").textContent = value;
+                        updateSlider(g);
+                    });
+                fetch("/rgb?color=b")
+                    .then(res => res.text())
+                    .then(value => {
+                        b.value = value;
+                        document.getElementById(b.id + "-val").textContent = value;
+                        updateSlider(b);
+                    });
+            } catch (e) { }
+        }
     </script>
 </body>
 
