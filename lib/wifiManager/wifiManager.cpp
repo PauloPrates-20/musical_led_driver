@@ -16,7 +16,7 @@ static void start_ap() {
     IPAddress subnet(255, 255, 255, 0);
     WiFi.mode(WIFI_AP);
     esp_err_t ret = esp_wifi_get_mac(WIFI_IF_AP, base_mac);
-    sprintf(apName, "MUSILED-%02X%02X", base_mac[0], base_mac[1]);
+    sprintf(apName, "RGBass-%02X%02X", base_mac[0], base_mac[1]);
     WiFi.softAPConfig(local_ip, gateway, subnet);
     WiFi.softAP(apName, "12345678");
     Serial.println("AP mode started.");
