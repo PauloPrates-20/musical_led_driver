@@ -2690,26 +2690,6 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 68.58) (xy 74.93 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "76671e6e-c2a4-43bd-bcfa-c478dc9aa83a")
-	)
-	(wire
-		(pts
-			(xy 80.01 63.5) (xy 80.01 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81826077-b5d9-4f4e-8ae7-e5f9513ede3a")
-	)
-	(wire
-		(pts
 			(xy 36.83 26.67) (xy 36.83 29.21)
 		)
 		(stroke
@@ -3799,7 +3779,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P7.50mm"
 			(at 45.4152 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4115,7 +4095,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x04_P2.00mm_Vertical"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
 			(at 265.43 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -4360,7 +4340,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HM-1-AU_Horizontal"
+		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD4_Horizontal"
 			(at 71.12 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4455,7 +4435,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NRJ6HM-1-AU_Horizontal"
+		(property "Footprint" "Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HFD4_Horizontal"
 			(at 72.39 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4925,7 +4905,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P7.50mm"
 			(at 23.1648 60.96 0)
 			(hide yes)
 			(show_name no)
