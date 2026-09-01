@@ -1,8 +1,9 @@
 #include "web.h"
 #include "storage.h"
-#include "rgb_controller.h"
+#include "musical_rgb.h"
 #include <string>
 
+extern MusicalRGB rgb;
 WebServer server(80);
 RGBConfig rgbConfig{};
 

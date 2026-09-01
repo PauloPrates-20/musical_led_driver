@@ -1,16 +1,14 @@
 #include <Arduino.h>
 #include "config.h"
-#include "rgb_controller.h"
+#include "musical_rgb.h"
 #include "web.h"
 #include "wifiManager.h"
 
-RGBController rgb(R_GATE, G_GATE, B_GATE);
+MusicalRGB rgb(R_GATE, G_GATE, B_GATE, BASS_IN, MID_IN, HIGH_IN, DETECT_PIN);
 
 void setup() {
     Serial.begin(115200);
     rgb.begin();
-    pinMode(DETECT_PIN, INPUT_PULLUP);
-    digitalWrite(DETECT_PIN, HIGH);
     WiFiManager::start();
     InitServer();
 }

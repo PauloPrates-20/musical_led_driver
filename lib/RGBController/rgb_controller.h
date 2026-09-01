@@ -28,7 +28,7 @@ public:
     float getBrightness();
     uint8_t getInterval();
     ControllerModes getMode();
-    void loop();
+    virtual void loop();
     void reset();
     void setRedHue(uint8_t val);
     void setGreenHue(uint8_t val);
@@ -37,7 +37,7 @@ public:
     uint8_t getGreenHue();
     uint8_t getBlueHue();
 
-private:
+protected:
     LED _r, _g, _b;
     LedCycles _cycle;
     ControllerModes _mode;
@@ -45,5 +45,3 @@ private:
     float _bright;
     HueValues _hue;
 };
-
-extern RGBController rgb;
