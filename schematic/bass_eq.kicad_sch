@@ -1101,6 +1101,12 @@
 		(uuid "aabfd6c6-7921-4dad-b95c-62eabafec930")
 	)
 	(junction
+		(at 238.76 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d79a16f9-e9b8-4508-a800-be6344ed996b")
+	)
+	(junction
 		(at 195.58 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1187,6 +1193,26 @@
 			(type default)
 		)
 		(uuid "1d85014c-4bc9-42e8-9a38-c0cacded581b")
+	)
+	(wire
+		(pts
+			(xy 238.76 100.33) (xy 238.76 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e8fd28f-6cd5-4fb5-a364-0bb79a8f5403")
+	)
+	(wire
+		(pts
+			(xy 238.76 100.33) (xy 246.38 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "326bfd47-73c2-49d0-9f2a-77ea1ab7689d")
 	)
 	(wire
 		(pts
@@ -1520,6 +1546,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 110.49) (xy 238.76 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9388935-ec5e-45cd-89fd-cdf1b38298a9")
+	)
+	(wire
+		(pts
 			(xy 224.79 100.33) (xy 226.06 100.33)
 		)
 		(stroke
@@ -1671,7 +1707,7 @@
 	)
 	(hierarchical_label "OUT"
 		(shape output)
-		(at 238.76 100.33 0)
+		(at 246.38 100.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1853,6 +1889,88 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
 					(reference "R207")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 238.76 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "197e1962-4fe3-43c2-8f3e-76a387c76b1e")
+		(property "Reference" "R208"
+			(at 241.3 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1M"
+			(at 241.3 107.9499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 236.982 106.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 238.76 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98819e45-4ea2-45a1-b955-ebaaeb7fd9f0")
+		)
+		(pin "2"
+			(uuid "32c68506-cfaa-44a2-a286-15984f825590")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
+					(reference "R208")
 					(unit 1)
 				)
 			)
@@ -2429,6 +2547,84 @@
 			(project "musical_led_driver"
 				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
 					(reference "#PWR0201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5185407e-e040-4fed-8a15-9d5b5a078308")
+		(property "Reference" "#PWR0205"
+			(at 238.76 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.76 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 238.76 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0dbc7a97-599f-477e-95eb-345afa5a3654")
+		)
+		(instances
+			(project "musical_led_driver"
+				(path "/a9a513de-6b2a-426f-bb6b-8bd4a1a28e3b/1d550879-931e-4fb2-b94d-2982bbaa2bf0"
+					(reference "#PWR0205")
 					(unit 1)
 				)
 			)
