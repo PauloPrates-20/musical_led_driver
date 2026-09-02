@@ -2536,7 +2536,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "50k"
 			(at 187.96 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)

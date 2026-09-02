@@ -1712,7 +1712,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "50k"
 			(at 186.69 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
