@@ -141,6 +141,7 @@ void InitServer() {
     server.on("/brightness", handleBrightness);
     server.on("/wifi", handleWiFi);
     
+    server.enableCORS();
     server.begin();
     Serial.println("Server started.");
 }
