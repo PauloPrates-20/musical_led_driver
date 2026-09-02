@@ -119,6 +119,15 @@ void handleWiFi() {
         return;
     }
 
+    if(server.hasArg("q")) {
+        char buffer[128];
+        WiFiConfig wifi = Storage::getWiFiConfig();
+        
+        sprintf(buffer, "{\"ssid\": \"%s\", \"passwd\": \"%s\"}", wifi.ssid, wifi.passwd);
+        server.send(200, "application/json", buffer);
+        return;
+    }
+
     Storage::clearWiFiConfig();
     server.send(200);
     ESP.restart();
