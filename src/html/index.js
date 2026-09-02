@@ -1,4 +1,5 @@
-const dev = false;
+const devRoute = "192.168.4.1";
+const url = "http://" + (devRoute ?? "127.0.0.1") + "/";
 
 const modes = {
     default: {
@@ -88,11 +89,9 @@ for (let i = 0; i < buttons.length; i++) {
         mode = modes[this.id];
         checkMode();
 
-        if(!dev) {
-            try {
-                fetch("/mode?val=" + i);
-            } catch (e) { }
-        }
+        try {
+            fetch(url + "mode?val=" + i);
+        } catch (e) { }
     });
 }
 
@@ -115,33 +114,27 @@ function rgbSliderEvent() {
     updateSlider(this);
     document.getElementById(this.id + "-val").textContent = this.value;
 
-    if(!dev) {
-        try {
-            fetch("/rgb?color=" + this.id.replace("-hue", "") + "&val=" + this.value);
-        } catch (e) { }
-    }
+    try {
+        fetch(url + "rgb?color=" + this.id.replace("-hue", "") + "&val=" + this.value);
+    } catch (e) { }
 }
 
 function intervalSliderEvent() {
     updateSlider(this);
     document.getElementById(this.id + "-val").textContent = this.value + " ms";
 
-    if(!dev) {
-        try {
-            fetch("/interval?val=" + this.value);
-        } catch (e) { }
-    }
+    try {
+        fetch(url + "interval?val=" + this.value);
+    } catch (e) { }
 }
 
 function brightnessSliderEvent() {
     updateSlider(this);
     document.getElementById(this.id + "-val").textContent = this.value + "%";
 
-    if(!dev) {
-        try {
-            fetch("/brightness?val=" + this.value);
-        } catch (e) { }
-    }
+    try {
+        fetch(url + "brightness?val=" + this.value);
+    } catch (e) { }
 }
 
 r.addEventListener('input', rgbSliderEvent);
@@ -155,58 +148,48 @@ updateSlider(bright);
 interval.addEventListener('input', intervalSliderEvent);
 updateSlider(interval);
 
-if(!dev) {
+async function loadData() {
     try {
-        fetch("/interval")
-            .then(res => res.text())
-            .then(value => {
-                interval.value = value;
-                document.getElementById(interval.id + "-val").textContent = value + " ms";
-                updateSlider(interval);
-            });
-    } catch (e) { }
-    
+        const value = await (await fetch(url + "interval")).text();
+        interval.value = value;
+        document.getElementById(interval.id + "-val").textContent = value + " ms";
+        updateSlider(interval);
+    } catch(e) {}
+
     try {
-        fetch("/brightness")
-            .then(res => res.text())
-            .then(value => {
-                bright.value = value;
-                document.getElementById(bright.id + "-val").textContent = value + "%";
-                updateSlider(bright);
-            });
-    } catch (e) { }
-    
+        const value = await (await fetch(url + "brightness")).text();
+        bright.value = value;
+        document.getElementById(bright.id + "-val").textContent = value + "%";
+        updateSlider(bright);
+    } catch(e) {}
+
     try {
-        fetch("/mode")
-            .then(res => res.text())
-            .then(value => {
-                mode = modes[buttons[value].id];
-                setActive(value);
-                checkMode();
-            });
-    } catch (e) { }
-    
+        const value = await (await fetch(url + "mode")).text();
+        mode = modes[buttons[value].id];
+        setActive(value);
+        checkMode();
+    } catch(e) {}
+
     try {
-        fetch("/rgb?color=r")
-            .then(res => res.text())
-            .then(value => {
-                r.value = value;
-                document.getElementById(r.id + "-val").textContent = value;
-                updateSlider(r);
-            });
-        fetch("/rgb?color=g")
-            .then(res => res.text())
-            .then(value => {
-                g.value = value;
-                document.getElementById(g.id + "-val").textContent = value;
-                updateSlider(g);
-            });
-        fetch("/rgb?color=b")
-            .then(res => res.text())
-            .then(value => {
-                b.value = value;
-                document.getElementById(b.id + "-val").textContent = value;
-                updateSlider(b);
-            });
-    } catch (e) { }
+        const value = await (await fetch(url + "rgb?color=r")).text();
+        r.value = value;
+        document.getElementById(r.id + "-val").textContent = value;
+        updateSlider(r);
+    } catch(e) {}
+
+    try {
+        const value = await (await fetch(url + "rgb?color=g")).text();
+        g.value = value;
+        document.getElementById(g.id + "-val").textContent = value;
+        updateSlider(g);
+    } catch(e) {}
+
+    try {
+        const value = await (await fetch(url + "rgb?color=b")).text();
+        b.value = value;
+        document.getElementById(b.id + "-val").textContent = value;
+        updateSlider(b);
+    } catch(e) {}
 }
+
+loadData();
