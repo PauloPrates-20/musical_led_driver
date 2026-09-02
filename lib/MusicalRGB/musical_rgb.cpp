@@ -27,7 +27,7 @@ LEDFunc musical_functions[ControllerModes::MODE_COUNT] = {
 };
 
 void MusicalRGB::musical() {
-    if(_detect != AUDIO_CONNECTED) {
+    if(_detect != AUDIO_CONNECTED || (_readings.bass < 40 && _readings.mid < 40 && _readings.high < 40)) {
         idle();
 #ifdef DEBUG
         if(millis() - last_debug >= 1*1000) {
@@ -72,12 +72,12 @@ void MusicalRGB::loop() {
         last_read = millis();
     }
 
-    // if(millis() - decay >= _interval) {
-    //     _readings.bass = max(0, (_readings.bass - 5));
-    //     _readings.mid = max(0, (_readings.mid - 5));
-    //     _readings.high = max(0, (_readings.high - 5));
-    //     decay = millis();
-    // }
+    if(millis() - decay >= MIN_INTERVAL) {
+        _readings.bass = max(0, (_readings.bass - 5));
+        _readings.mid = max(0, (_readings.mid - 5));
+        _readings.high = max(0, (_readings.high - 5));
+        decay = millis();
+    }
 
     if(_mode == MODE_IDLE || _mode == MODE_RGB || _mode == MODE_MUSIC) {
         _interval = max(MIN_INTERVAL, _interval);
