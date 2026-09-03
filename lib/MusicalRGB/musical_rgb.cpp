@@ -120,7 +120,7 @@ void MusicalRGB::loop() {
 
     if(_mode == MODE_MUSIC) {
         _min_interval = 0;
-        _interval = is_hue_low()? MIN_INTERVAL : 0;
+        _interval = (is_hue_low() || _detect != AUDIO_CONNECTED)? MIN_INTERVAL : 0;
     } else {
         _min_interval = MIN_INTERVAL;
     }
