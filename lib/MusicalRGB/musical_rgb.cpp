@@ -1,6 +1,6 @@
 #include "musical_rgb.h"
 
-// #define DEBUG
+#define DEBUG
 
 #define MIN_INTERVAL (uint8_t)10
 #define MAX_INTERVAL (uint8_t)250
@@ -12,9 +12,7 @@ static uint64_t last_debug = millis();
 static bool printed = false;
 #endif
 
-using LEDFunc = void (MusicalRGB::*)();
-
-LEDFunc musical_functions[ControllerModes::MODE_COUNT] = {
+const MusicalRGB::LEDFunc MusicalRGB::_functions[ControllerModes::MODE_COUNT] = {
     &MusicalRGB::idle,
     &MusicalRGB::rgb,
     &MusicalRGB::write,
@@ -58,6 +56,10 @@ bool MusicalRGB::read_detect() {
     return digitalRead(_detect_pin);
 }
 
+void MusicalRGB::dispatch() {
+    (this->*_functions[_mode])();
+}
+
 void MusicalRGB::loop() {
     static uint64_t last = 0;
     static uint64_t decay = 0;
@@ -79,14 +81,13 @@ void MusicalRGB::loop() {
         decay = millis();
     }
 
-    if(_mode == MODE_IDLE || _mode == MODE_RGB || _mode == MODE_MUSIC) {
-        _interval = max(MIN_INTERVAL, _interval);
+    if(_mode == MODE_MUSIC) {
+        _min_interval = 0;
+    } else {
+        _min_interval = 10;
     }
 
-    if(millis() - last >= _interval) {
-        (this->*musical_functions[_mode])();
-        last = millis();
-    }
+    RGBController::loop();
 
 #ifdef DEBUG
     if(printed) {

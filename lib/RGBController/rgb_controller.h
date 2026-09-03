@@ -4,6 +4,9 @@
 #include "led.h"
 #include "../../include/config.h"
 
+#define MIN_INTERVAL (uint8_t)10
+#define MAX_INTERVAL (uint8_t)250
+
 struct HueValues {
     uint8_t r;
     uint8_t g;
@@ -28,6 +31,7 @@ public:
     float getBrightness();
     uint8_t getInterval();
     ControllerModes getMode();
+    virtual void dispatch();
     virtual void loop();
     void reset();
     void setRedHue(uint8_t val);
@@ -44,4 +48,11 @@ protected:
     uint8_t _interval;
     float _bright;
     HueValues _hue;
+    uint8_t _min_interval = MIN_INTERVAL;
+    uint8_t _max_interval = MAX_INTERVAL;
+    const float _TIME_MOD_INC = 1.0f/51;
+
+    using LEDFunc = void (RGBController::*)();
+
+    static const LEDFunc _functions[MODE_COUNT];
 };

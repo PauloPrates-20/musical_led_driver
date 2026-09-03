@@ -26,6 +26,7 @@ public:
     }
 
     void musical();
+    void dispatch() override;
     void loop() override;
 protected:
     uint8_t _bass_pin, _mid_pin, _high_pin, _detect_pin;
@@ -33,4 +34,8 @@ protected:
     MusicalReadings _readings;
 
     bool read_detect();
+
+    using LEDFunc = void (MusicalRGB::*)();
+
+    static const LEDFunc _functions[MODE_COUNT];
 };

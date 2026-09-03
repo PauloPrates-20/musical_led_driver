@@ -2,13 +2,7 @@
 #include "rgb_controller.h"
 #include "storage.h"
 
-#define MIN_INTERVAL (uint8_t)10
-#define MAX_INTERVAL (uint8_t)250
-#define TIME_MOD_INC (1.0f/51)
-
-using LEDFunc = void (RGBController::*)();
-
-LEDFunc functions[ControllerModes::MODE_COUNT] = {
+const RGBController::LEDFunc RGBController::_functions[ControllerModes::MODE_COUNT] = {
     &RGBController::idle,
     &RGBController::rgb,
     &RGBController::write,
@@ -21,7 +15,7 @@ LEDFunc functions[ControllerModes::MODE_COUNT] = {
 };
 
 RGBController::RGBController(uint8_t r, uint8_t g, uint8_t b) :
-    _r(r), _g(g), _b(b), _cycle(RED), _mode(MODE_IDLE), _interval(MIN_INTERVAL), _bright(1.0f),
+    _r(r), _g(g), _b(b), _cycle(RED), _mode(MODE_IDLE), _interval(_min_interval), _bright(1.0f),
     _hue(HueValues{.r = 255, .g = 255, .b = 255}) {}
 
 void RGBController::begin() {
@@ -208,7 +202,7 @@ ControllerModes RGBController::getMode() {
 }
 
 void RGBController::setInterval(uint8_t interval_ms) {
-    _interval = min(MAX_INTERVAL, interval_ms);
+    _interval = min(_max_interval, interval_ms);
 }
 
 uint8_t RGBController::getInterval() {
@@ -260,9 +254,9 @@ void RGBController::write() {
         time_mod = 1.0f;
     } else {
         if(mod_dir == DIR_UP) {
-            time_mod = min(1.0f, time_mod + TIME_MOD_INC);
+            time_mod = min(1.0f, time_mod + _TIME_MOD_INC);
         } else if(mod_dir == DIR_DOWN) {
-            time_mod = max(0.0f, time_mod - TIME_MOD_INC);
+            time_mod = max(0.0f, time_mod - _TIME_MOD_INC);
         }
 
         if(time_mod == 1.0f) {
@@ -277,14 +271,18 @@ void RGBController::write() {
     _b.write((uint8_t)(_hue.b*_bright*time_mod));
 }
 
+void RGBController::dispatch() {
+    (this->*_functions[_mode])();
+}
+
 void RGBController::loop() {
     static uint64_t last = 0;
     if(_mode == MODE_IDLE || _mode == MODE_RGB || _mode == MODE_MUSIC) {
-        _interval = max(MIN_INTERVAL, _interval);
+        _interval = max(_min_interval, _interval);
     }
 
     if(millis() - last >= _interval) {
-        (this->*functions[_mode])();
+        dispatch();
         last = millis();
     }
 }
