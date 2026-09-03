@@ -15,8 +15,7 @@ const RGBController::LEDFunc RGBController::_functions[ControllerModes::MODE_COU
 };
 
 RGBController::RGBController(uint8_t r, uint8_t g, uint8_t b) :
-    _r(r), _g(g), _b(b), _cycle(RED), _mode(MODE_IDLE), _interval(_min_interval), _bright(1.0f),
-    _hue(HueValues{.r = 255, .g = 255, .b = 255}) {}
+    _r(r), _g(g), _b(b) {}
 
 void RGBController::begin() {
     if(Storage::RGBConfigAvailable()) {

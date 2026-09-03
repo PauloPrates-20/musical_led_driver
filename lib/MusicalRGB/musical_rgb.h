@@ -4,9 +4,14 @@
 #include <Arduino.h>
 
 struct MusicalReadings {
-    uint8_t bass = 0;
-    uint8_t mid = 0;
-    uint8_t high = 0;
+    uint16_t bass = 0;
+    uint16_t mid = 0;
+    uint16_t high = 0;
+};
+
+enum MusicStates {
+    MUSIC_FALLING,
+    MUSIC_RISING,
 };
 
 class MusicalRGB : public RGBController {
@@ -31,9 +36,15 @@ public:
 protected:
     uint8_t _bass_pin, _mid_pin, _high_pin, _detect_pin;
     bool _detect;
-    MusicalReadings _readings;
+    MusicalReadings _readings{};
+    HueValues _musical_hues{0, 0, 0};
+    MusicStates _state = MUSIC_RISING;
 
     bool read_detect();
+    void read_input();
+    void decay();
+    void increase(unsigned int cycles = 1);
+    bool is_hue_low();
 
     using LEDFunc = void (MusicalRGB::*)();
 

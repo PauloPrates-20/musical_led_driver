@@ -8,9 +8,12 @@
 #define MAX_INTERVAL (uint8_t)250
 
 struct HueValues {
-    uint8_t r;
-    uint8_t g;
-    uint8_t b;
+    uint8_t r = 255;
+    uint8_t g = 255;
+    uint8_t b = 255;
+
+    HueValues() = default;
+    HueValues(uint8_t _r, uint8_t _g, uint8_t _b) : r(_r), g(_g), b(_b) {}
 };
 
 class RGBController {
@@ -43,14 +46,14 @@ public:
 
 protected:
     LED _r, _g, _b;
-    LedCycles _cycle;
-    ControllerModes _mode;
-    uint8_t _interval;
-    float _bright;
-    HueValues _hue;
+    LedCycles _cycle = RED;
     uint8_t _min_interval = MIN_INTERVAL;
     uint8_t _max_interval = MAX_INTERVAL;
     const float _TIME_MOD_INC = 1.0f/51;
+    ControllerModes _mode = MODE_IDLE;
+    float _bright = 1.0f;
+    HueValues _hue{};
+    uint8_t _interval = _min_interval;
 
     using LEDFunc = void (RGBController::*)();
 
