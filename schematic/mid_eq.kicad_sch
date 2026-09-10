@@ -2113,7 +2113,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1M"
+		(property "Value" "560k"
 			(at 241.3 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2352,7 +2352,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "1k"
 			(at 179.07 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2590,7 +2590,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "49k9"
 			(at 201.93 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
