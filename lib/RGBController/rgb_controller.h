@@ -8,9 +8,9 @@
 #define MAX_INTERVAL (uint8_t)250
 
 struct HueValues {
-    uint16_t r = 255;
-    uint16_t g = 255;
-    uint16_t b = 255;
+    uint16_t r = 4095;
+    uint16_t g = 4095;
+    uint16_t b = 4095;
 
     HueValues() = default;
     HueValues(uint16_t _r, uint16_t _g, uint16_t _b) : r(_r), g(_g), b(_b) {}

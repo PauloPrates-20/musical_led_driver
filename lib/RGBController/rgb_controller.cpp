@@ -114,9 +114,9 @@ void RGBController::rgb() {
 
 void RGBController::on() {
     if(_interval == 0) {
-        _r.write((uint8_t)(_r.get_max_power()*_bright));
-        _g.write((uint8_t)(_g.get_max_power()*_bright));
-        _b.write((uint8_t)(_b.get_max_power()*_bright));
+        _r.write(_r.get_max_power()*_bright);
+        _g.write(_g.get_max_power()*_bright);
+        _b.write(_b.get_max_power()*_bright);
         return;
     }
 
@@ -143,7 +143,7 @@ void RGBController::red() {
     _b.off();
 
     if(_interval == 0) {
-        _r.write((uint8_t)(_r.get_max_power()*_bright));
+        _r.write(_r.get_max_power()*_bright);
         return;
     }
 
@@ -160,7 +160,7 @@ void RGBController::green() {
     _b.off();
 
     if(_interval == 0) {
-        _g.write((uint8_t)(_g.get_max_power()*_bright));
+        _g.write(_g.get_max_power()*_bright);
         return;
     }
 
@@ -177,7 +177,7 @@ void RGBController::blue() {
     _g.off();
     
     if(_interval == 0) {
-        _b.write((uint8_t)(_b.get_max_power()*_bright));
+        _b.write(_b.get_max_power()*_bright);
         return;
     }
 
@@ -254,9 +254,9 @@ void RGBController::write() {
         }
     }
 
-    _r.write((uint8_t)(_hue.r*_bright*_time_mod));
-    _g.write((uint8_t)(_hue.g*_bright*_time_mod));
-    _b.write((uint8_t)(_hue.b*_bright*_time_mod));
+    _r.write(_hue.r*_bright*_time_mod);
+    _g.write(_hue.g*_bright*_time_mod);
+    _b.write(_hue.b*_bright*_time_mod);
 }
 
 void RGBController::dispatch() {
