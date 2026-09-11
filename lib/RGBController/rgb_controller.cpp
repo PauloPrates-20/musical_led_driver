@@ -33,7 +33,7 @@ void RGBController::begin() {
 }
 
 void RGBController::idle() {
-    uint8_t var = 5;
+    uint8_t var = _r.get_max_power()/51;
 
     switch(_cycle) {
         case RED:
@@ -79,7 +79,7 @@ void RGBController::idle() {
 }
 
 void RGBController::rgb() {
-    uint8_t var = 5;
+    uint8_t var = _r.get_max_power()/51;
 
     switch(_cycle) {
         case RED:
@@ -120,7 +120,7 @@ void RGBController::on() {
         return;
     }
 
-    uint8_t var = 5;
+    uint8_t var = _r.get_max_power()/51;
     if(_r.get_state() == OFF || _r.get_state() == INCREASING) {
         _r.increase(var, _bright);
         _g.increase(var, _bright);
@@ -147,7 +147,7 @@ void RGBController::red() {
         return;
     }
 
-    uint8_t var = 5;
+    uint8_t var = _r.get_max_power()/51;
     if(_r.get_state() == OFF || _r.get_state() == INCREASING) {
         _r.increase(var, _bright);
     } else if(_r.get_state() == ON || _r.get_state() == DECREASING) {
@@ -164,7 +164,7 @@ void RGBController::green() {
         return;
     }
 
-    uint8_t var = 5;
+    uint8_t var = _r.get_max_power()/51;
     if(_g.get_state() == OFF || _g.get_state() == INCREASING) {
         _g.increase(var, _bright);
     } else if(_g.get_state() == ON || _g.get_state() == DECREASING) {
@@ -181,7 +181,7 @@ void RGBController::blue() {
         return;
     }
 
-    uint8_t var = 5;
+    uint8_t var = _r.get_max_power()/51;
     if(_b.get_state() == OFF || _b.get_state() == INCREASING) {
         _b.increase(var, _bright);
     } else if(_b.get_state() == ON || _b.get_state() == DECREASING) {
