@@ -1,46 +1,34 @@
 #include <Arduino.h>
 #include "led.h"
 
-#define MAX_POWER 255
-
-LED::LED(uint8_t pin) :
-    _pin(pin), _power(0), _max_power(MAX_POWER), _empty(false), _full(false), _state(OFF)
-{
-    analogWrite(_pin, 0);
-}
-
-void LED::increase(uint8_t value, float scale) {
+void LED::increase(uint16_t value, float scale) {
     _power = min(_power + value, (int)_max_power);
-    analogWrite(_pin, map(_power, 0, _max_power, 0, (uint8_t)(_max_power*scale)));
+    analogWrite(_pin, map(_power, 0, _max_power, 0, (uint16_t)(_max_power*scale)));
     _update_state(INCR);
 }
 
-void LED::decrease(uint8_t value, float scale) {
+void LED::decrease(uint16_t value, float scale) {
     _power = max(0, _power - value);
-    analogWrite(_pin, map(_power, 0, _max_power, 0, (uint8_t)(_max_power*scale)));
+    analogWrite(_pin, map(_power, 0, _max_power, 0, (uint16_t)(_max_power*scale)));
     _update_state(DECR);
 }
 
 void LED::on() {
-    analogWrite(_pin, _max_power);
-    _state = ON;
+    write(_max_power);
 }
 
 void LED::off() {
-    analogWrite(_pin, 0);
-    _state = OFF;
+    write(0);
 }
 
-void LED::write(uint8_t val) {
-    static uint8_t last = 0;
-
+void LED::write(uint16_t val) {
     analogWrite(_pin, val);
 
     if(val == 0) _state = OFF;
     else if(val == _max_power) _state = ON;
-    else _state = val >= last? INCREASING : DECREASING;
+    else _state = val >= _last_written? INCREASING : DECREASING;
 
-    last = val;
+    _last_written = val;
 }
 
 void LED::_update_state(LedDir dir) {
@@ -57,7 +45,7 @@ void LED::_update_state(LedDir dir) {
     }
 }
 
-uint8_t LED::get_power() {
+uint16_t LED::get_power() {
     return _power;
 }
 
@@ -74,18 +62,19 @@ LedStates LED::get_state() {
 }
 
 void LED::reset() {
-    _max_power = MAX_POWER;
+    _max_power = LED_MAX_POWER;
     _power = 0;
     _state = OFF;
     _empty = true;
     _full = false;
-    analogWrite(_pin, _power);
+    _last_written = 0;
+    write(_power);
 }
 
-void LED::set_max_power(uint8_t max) {
-    _max_power = min(MAX_POWER, (int)max);
+void LED::set_max_power(uint16_t max) {
+    _max_power = min(LED_MAX_POWER, max);
 }
 
-uint8_t LED::get_max_power() {
+uint16_t LED::get_max_power() {
     return _max_power;
 }
