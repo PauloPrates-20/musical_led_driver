@@ -14,9 +14,6 @@ const RGBController::LEDFunc RGBController::_functions[ControllerModes::MODE_COU
     &RGBController::off,
 };
 
-RGBController::RGBController(uint8_t r, uint8_t g, uint8_t b) :
-    _r(r), _g(g), _b(b) {}
-
 void RGBController::begin() {
     if(Storage::RGBConfigAvailable()) {
         Serial.println("RGB config available.");
@@ -216,58 +213,50 @@ float RGBController::getBrightness() {
     return _bright;
 }
 
-void RGBController::setRedHue(uint8_t val) {
+void RGBController::setRedHue(uint16_t val) {
     _hue.r = min(_r.get_max_power(), val);
 }
 
-void RGBController::setGreenHue(uint8_t val) {
+void RGBController::setGreenHue(uint16_t val) {
     _hue.g = min(_g.get_max_power(), val);
 }
 
-void RGBController::setBlueHue(uint8_t val) {
+void RGBController::setBlueHue(uint16_t val) {
     _hue.b = min(_b.get_max_power(), val);
 }
 
-uint8_t RGBController::getRedHue() {
+uint16_t RGBController::getRedHue() {
     return _hue.r;
 }
 
-uint8_t RGBController::getGreenHue() {
+uint16_t RGBController::getGreenHue() {
     return _hue.g;
 }
 
-uint8_t RGBController::getBlueHue() {
+uint16_t RGBController::getBlueHue() {
     return _hue.b;
 }
 
-enum ModDirs {
-    DIR_UP,
-    DIR_DOWN,
-};
-
 void RGBController::write() {
-    static float time_mod = 1.0f;
-    static ModDirs mod_dir = DIR_DOWN;
-
     if(_interval == 0) {
-        time_mod = 1.0f;
+        _time_mod = 1.0f;
     } else {
-        if(mod_dir == DIR_UP) {
-            time_mod = min(1.0f, time_mod + _TIME_MOD_INC);
-        } else if(mod_dir == DIR_DOWN) {
-            time_mod = max(0.0f, time_mod - _TIME_MOD_INC);
+        if(_mod_dir == DIR_UP) {
+            _time_mod = min(1.0f, _time_mod + _TIME_MOD_INC);
+        } else if(_mod_dir == DIR_DOWN) {
+            _time_mod = max(0.0f, _time_mod - _TIME_MOD_INC);
         }
 
-        if(time_mod == 1.0f) {
-            mod_dir = DIR_DOWN;
-        } else if(time_mod == 0.0f) {
-            mod_dir = DIR_UP;
+        if(_time_mod == 1.0f) {
+            _mod_dir = DIR_DOWN;
+        } else if(_time_mod == 0.0f) {
+            _mod_dir = DIR_UP;
         }
     }
 
-    _r.write((uint8_t)(_hue.r*_bright*time_mod));
-    _g.write((uint8_t)(_hue.g*_bright*time_mod));
-    _b.write((uint8_t)(_hue.b*_bright*time_mod));
+    _r.write((uint8_t)(_hue.r*_bright*_time_mod));
+    _g.write((uint8_t)(_hue.g*_bright*_time_mod));
+    _b.write((uint8_t)(_hue.b*_bright*_time_mod));
 }
 
 void RGBController::dispatch() {
@@ -275,14 +264,13 @@ void RGBController::dispatch() {
 }
 
 void RGBController::loop() {
-    static uint64_t last = 0;
     if(_mode == MODE_IDLE || _mode == MODE_RGB || _mode == MODE_MUSIC) {
         _interval = max(_min_interval, _interval);
     }
 
-    if(millis() - last >= _interval) {
+    if(millis() - _last_loop >= _interval) {
         dispatch();
-        last = millis();
+        _last_loop = millis();
     }
 }
 
