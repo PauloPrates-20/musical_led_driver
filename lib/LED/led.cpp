@@ -62,7 +62,7 @@ LedStates LED::get_state() {
 }
 
 void LED::reset() {
-    _max_power = LED_MAX_POWER;
+    _max_power = (1 << _resolution_bits) - 1;
     _power = 0;
     _state = OFF;
     _empty = true;
@@ -72,7 +72,7 @@ void LED::reset() {
 }
 
 void LED::set_max_power(uint16_t max) {
-    _max_power = min(LED_MAX_POWER, max);
+    _max_power = min<uint16_t>((1 << _resolution_bits) - 1, max);
 }
 
 uint16_t LED::get_max_power() {

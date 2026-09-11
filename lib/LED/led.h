@@ -1,8 +1,7 @@
 #pragma once
 
 #include <stdint.h>
-
-#define LED_MAX_POWER (uint16_t)4095
+#include <Arduino.h>
 
 enum LedStates {
     ON,
@@ -18,7 +17,9 @@ enum LedDir {
 
 class LED {
 public:
-    LED(uint8_t pin, uint8_t resolution_bits = 12, uint32_t freq_hz = 1000) : _pin(pin) {
+    LED(uint8_t pin, uint8_t resolution_bits = 12, uint32_t freq_hz = 1000) :
+        _pin(pin), _resolution_bits(resolution_bits), _max_power((1 << resolution_bits) - 1)
+    {
         analogWriteResolution(resolution_bits);
         analogWriteFrequency(freq_hz);
         write(0);
@@ -39,8 +40,8 @@ public:
 private:
     void _update_state(LedDir dir);
 
-    uint8_t _pin;
-    uint16_t _power = 0, _max_power = 4095, _last_written = 0;
+    uint8_t _pin, _resolution_bits;
+    uint16_t _power = 0, _max_power, _last_written = 0;
     bool _empty = false;
     bool _full = false;
     LedStates _state = OFF;
