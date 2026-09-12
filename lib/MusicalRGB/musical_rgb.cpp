@@ -26,7 +26,7 @@ void MusicalRGB::get_sound() {
 void MusicalRGB::musical() {
     if(_detect != AUDIO_CONNECTED) {
         idle();
-        DEBUG(Serial.println("AUDIO NOT CONNECTED"););
+        DEBUG("AUDIO NOT CONNECTED");
         return;
     }
 
@@ -34,7 +34,7 @@ void MusicalRGB::musical() {
 
     if(is_hue_low()) {
         idle();
-        DEBUG(Serial.println("STANDBY"););
+        DEBUG("STANDBY");
         return;
     }
 
@@ -42,20 +42,8 @@ void MusicalRGB::musical() {
     _g.write((_musical_hues.g*_bright));
     _b.write((_musical_hues.b*_bright));
 
-    DEBUG(Serial.print("Red (BASS_IN): ");
-        Serial.println(_readings.bass);
-        Serial.print("Green (MID_IN): ");
-        Serial.println(_readings.mid);
-        Serial.print("Blue (HIGH_IN): ");
-        Serial.println(_readings.high);
-
-        Serial.print("Converted Red: ");
-        Serial.println(_musical_hues.r);
-        Serial.print("Converted Green: ");
-        Serial.println(_musical_hues.g);
-        Serial.print("Converted Blue: ");
-        Serial.println(_musical_hues.b);
-    );
+    DEBUG("Red (bass_in): %d\nGreen (mid_in): %d\nBlue (high_in): %d", _readings.bass, _readings.mid, _readings.high);
+    DEBUG("HUE Red: %d\nHUE Green: %d\nHUE Blue: %d", _musical_hues.r, _musical_hues.g, _musical_hues.b);
 }
 
 bool MusicalRGB::read_detect() {

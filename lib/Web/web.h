@@ -1,7 +1,8 @@
 #pragma once
 
-#include <WebServer.h>
+#include <AsyncTCP.h>
+#include <ESPAsyncWebServer.h>
 
 void InitServer();
 
-extern WebServer server;
+extern AsyncWebServer server;
