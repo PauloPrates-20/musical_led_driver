@@ -33,9 +33,13 @@ void MusicalRGB::musical() {
     get_sound();
 
     if(is_hue_low()) {
-        idle();
-        DEBUG("STANDBY");
-        return;
+        if(millis() - _last_standby >= 5000) {
+            idle();
+            DEBUG("STANDBY");
+            return;
+        }
+    } else {
+        _last_standby = millis();
     }
 
     _r.write((_musical_hues.r*_bright));

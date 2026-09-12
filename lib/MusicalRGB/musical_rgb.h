@@ -26,7 +26,8 @@ protected:
     bool _detect;
     MusicalReadings _readings{};
     HueValues _musical_hues{0, 0, 0};
-    uint8_t _refresh_rate = 144;
+    uint32_t _refresh_rate = 144;
+    uint64_t _last_standby = 0;
 
     bool read_detect();
     void get_sound();
