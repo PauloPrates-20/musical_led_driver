@@ -41,13 +41,15 @@ enum ControllerModes {
 // #define DEBUG_MODE
 
 #ifdef DEBUG_MODE
-#define DEBUG(code) do { \
+#define DEBUG(...) do { \
     static uint64_t last_print = 0; \
+    char buffer[128]; \
+    sprintf(buffer, __VA_ARGS__); \
     if(millis() - last_print >= 1000) { \
-        code \
+        Serial.println(buffer); \
         last_print = millis(); \
     } \
 } while(0);
 #else
-#define DEBUG(code) do { } while(0)
+#define DEBUG(...) do { } while(0)
 #endif
