@@ -5,7 +5,7 @@ void Sampler::get_readings(MusicalReadings &buffer, bool reset) {
         return;
     }
 
-    const int MIN_POWER = (4095)/4;
+    const int MIN_POWER = (4095)/5;
     
     uint16_t bass_mean = _readings.bass/_acc;
     uint16_t mid_mean = _readings.mid/_acc;
