@@ -2113,7 +2113,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "560k"
+		(property "Value" "1M"
 			(at 241.3 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3,3 +3,4 @@
 schematic/*backups
 schematic/~*
 *.zip
+.history/
